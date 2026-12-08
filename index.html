@@ -3,68 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vestigia Studio · Diseño web y marca personal para autónomos</title>
-<meta name="description" content="Estudio de diseño web en Mallorca. Diseñamos la marca personal y la web de autónomos y pequeños negocios, con el dominio incluido. Precio cerrado y sin sorpresas.">
-<meta name="theme-color" content="#241C16">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23241C16'/%3E%3Ccircle cx='17' cy='17' r='12.5' fill='none' stroke='%23B08A3C'/%3E%3Cpath d='M17 6.5 L21.5 21 L17 27.5 L12.5 21 Z' fill='none' stroke='%23F1ECE2' stroke-width='1.4'/%3E%3Ccircle cx='17' cy='17' r='1.7' fill='%23B08A3C'/%3E%3C/svg%3E">
+<title>Estudi Vilà · Damos el salto digital contigo</title>
+<meta name="description" content="Estudi Vilà es un estudio pequeño de diseño web para autónomos y pequeños negocios: diseño, desarrollo, dominio y, si hace falta, la marca. Trato personal y precio cerrado antes de empezar.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316191C'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='20' fill='%23E86132'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://estudivila.com/">
 
-<!-- Vista previa al compartir. Cuando haya dominio, poner las rutas
-     absolutas (https://dominio/img/og.png) y añadir og:url y canonical. -->
+<!-- Vista previa al compartir -->
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://estudivila.com/">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Vestigia Studio">
-<meta property="og:title" content="Vestigia Studio · Diseño web y marca personal para autónomos">
-<meta property="og:description" content="Marca, web y dominio para autónomos y pequeños negocios. Precio cerrado, desde Mallorca.">
-<meta property="og:image" content="img/og.png">
+<meta property="og:site_name" content="Estudi Vilà">
+<meta property="og:title" content="Estudi Vilà · Damos el salto digital contigo">
+<meta property="og:description" content="Webs para autónomos y pequeños negocios que quieren dar el salto. Trato personal y precio cerrado.">
+<meta property="og:image" content="https://estudivila.com/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,600;75..125,800;75..125,900&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
 <style>
-  /* ==========================================================
-     Vestigia Studio
-     Clave: publicación científica sobre papel.
-     Cabecera marrón oscuro con sello, grano de papel, y una
-     lámina de sección estratigráfica dibujada en SVG que se
-     traza al cargar. Tema único y claro, a propósito.
-     ========================================================== */
+  /* Estudi Vilà
+     Una sola columna, texto bien compuesto y las webs reales
+     a la vista. Sin adornos que no digan nada. */
 
   :root {
-    --paper:    #F5F3ED;
-    --paper-2:  #EDEAE1;
-    --paper-3:  #E6E1D5;
-    --card:     #FBFAF6;
-
-    --ink:      #14181C;
-    --ink-2:    #4D555C;
-    --ink-3:    #838B92;
-
-    --hair:     rgba(20,24,28,.16);
-    --hair-2:   rgba(20,24,28,.09);
-
-    --claret:   #8A2E2A;
-    --claret-2: #A9463F;
-    --sand:     #E7D6AE;
-    --sand-2:   #F0E3C4;
-    --brass:    #B08A3C;
-
-    --bar:      #241C16;
-    --bar-2:    #2E251D;
-    --bar-ink:  #F1ECE2;
-    --bar-ink-2:#B9AE9D;
-    --bar-hair: rgba(241,236,226,.16);
+    --pie: 3.5rem; /* alto del pie */
+    --logo: clamp(3rem, 6vw, 5.5rem); /* alto del logo de la cabecera */
+    --paper: #F6F4EF;
+    --card:  #FFFFFF;
+    --ink:   #16191C;
+    --ink-2: #4A5056;
+    --ink-3: #80868C;
+    --hair:  rgba(22,25,28,.14);
+    --accent:#8A2E2A;
 
     --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
     --sans:  "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --mono:  "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
 
-    --gutter: clamp(1.25rem, 4vw, 3.5rem);
-    --maxw: 80rem;
-    --nav: 4.5rem;
-    --r: 3px;
+    --measure: 40rem;
+    --wide: 64rem;
+    --gutter: clamp(1rem, 5vw, 2.5rem);
   }
 
   * { box-sizing: border-box; }
@@ -72,1589 +55,836 @@
 
   body {
     margin: 0;
-    background-color: var(--paper);
-    background-image:
-      radial-gradient(ellipse 60% 45% at 78% 8%, rgba(176,138,60,.10), transparent 65%),
-      radial-gradient(ellipse 55% 40% at 5% 62%, rgba(138,46,42,.06), transparent 68%);
-    background-attachment: fixed;
+    background: var(--paper);
     color: var(--ink);
     font-family: var(--sans);
-    font-size: 1rem;
-    line-height: 1.6;
+    font-size: 1.0625rem;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
   }
 
-  /* grano de papel */
+  /* Fondo: manchas de color pastel muy difuminadas (melocotón, verde
+     salvia, lavanda) y, encima, cintas de líneas finas como seda
+     (img/ondas.svg). Todo fijo: el contenido se desliza por encima.
+     El grano de body::after evita que el degradado se vea plano. */
+  body::before, body::after {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  }
   body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: .26;
-    mix-blend-mode: multiply;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='.5'/></svg>");
+    background:
+      url(img/ondas.svg) center / cover no-repeat,
+      radial-gradient(45rem 32rem at 38% -5%, rgba(244,196,178,.75), transparent 70%),
+      radial-gradient(30rem 30rem at -5% 70%, rgba(246,206,190,.55), transparent 70%),
+      radial-gradient(40rem 34rem at 100% 40%, rgba(204,226,220,.75), transparent 70%),
+      radial-gradient(44rem 30rem at 85% 105%, rgba(220,214,240,.8), transparent 70%),
+      var(--paper);
+  }
+  body::after {
+    opacity: .07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
-  header, main, footer { position: relative; z-index: 1; }
-
-  h1, h2, h3 { margin: 0; line-height: 1.05; text-wrap: balance; font-weight: 600; }
+  h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
   p { margin: 0; }
-  a { color: inherit; text-decoration: none; }
-  :focus-visible { outline: 2px solid var(--claret); outline-offset: 3px; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-  .wrap {
-    width: 100%;
-    max-width: var(--maxw);
-    margin-inline: auto;
-    padding-inline: var(--gutter);
+  .wrap { max-width: var(--wide); margin-inline: auto; padding-inline: var(--gutter); }
+  .narrow { max-width: var(--measure); }
+
+  .link { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  .link:hover { text-decoration-thickness: 2px; }
+
+  /* ---------- cabecera ---------- */
+  .top {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding-block: 1rem;
   }
-
-  .lbl {
-    font-size: .6875rem;
-    font-weight: 600;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--ink-3);
+  /* la marca: logo «{ estudi VILÀ }». El jpg es de 1000×1000 con mucho blanco
+     alrededor; se recorta a la caja del logo (x 125–905, y 380–695) y el blanco
+     se funde con el papel con multiply. */
+  .brand {
+    display: block; height: var(--logo); aspect-ratio: 780 / 315; overflow: hidden;
   }
+  .brand img {
+    display: block; width: calc(100% * 1000 / 780); max-width: none; height: auto;
+    margin: calc(-100% * 380 / 780) 0 0 calc(-100% * 125 / 780);
+    mix-blend-mode: multiply;
+  }
+  .top nav {
+    display: flex; align-items: center; gap: .25rem;
+    padding: .35rem; border-radius: 999px;
+    background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.8);
+    box-shadow: 0 6px 24px rgba(22,25,28,.06);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    font-size: .9375rem;
+  }
+  .top nav a { padding: .5rem .9rem; color: var(--ink-2); text-decoration: none; border-radius: 999px; }
+  .top nav a:hover { color: var(--ink); }
+  .top nav .btn { padding: .6rem 1.1rem; color: var(--paper); }
+  .top nav .btn:hover { color: var(--paper); }
+  @media (max-width: 40rem) { .top nav a:not(.btn) { display: none; } } }
 
-  .sect-no {
-    font-family: var(--serif);
-    font-size: .875rem;
-    color: var(--claret);
-    letter-spacing: .03em;
+  /* ---------- etiqueta ---------- */
+  .tag {
+    display: inline-flex; align-items: center; gap: .55rem;
+    padding: .4rem .85rem; border-radius: 999px;
+    background: rgba(255,255,255,.65); border: 1px solid rgba(255,255,255,.9);
+    font-size: .8125rem; font-weight: 500; color: var(--ink-2);
+  }
+  .tag::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--ink-3); }
+  .tag.live { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+  .tag.live::before { background: #3FA36B; box-shadow: 0 0 0 0 rgba(63,163,107,.5); animation: live 2.2s ease-out infinite; }
+  @keyframes live { to { box-shadow: 0 0 0 .5rem rgba(63,163,107,0); } }
+
+  /* ---------- presentación ---------- */
+  /* la portada entera (texto, botones y foto) tiene que caber en la primera
+     pantalla: el titular y la foto también se ajustan a la altura (svh) */
+  .intro { padding-block: clamp(1rem, 3svh, 2.5rem) clamp(3rem, 8vw, 5rem); }
+  .intro h1 { font-weight: 400; font-size: clamp(2.2rem, min(5.6vw, 8svh), 3.75rem); line-height: 1.08; max-width: 20ch; }
+  .intro h1 em { color: var(--accent); }
+  .intro p { margin-top: 1.5rem; color: var(--ink-2); font-size: 1.1875rem; }
+  .intro p + p { margin-top: 1rem; }
+  .intro .cta { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+
+  .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: clamp(2rem, 6vw, 4.5rem); align-items: center; }
+  /* La foto va en un marco inclinado (paralelogramo). Detrás, desplazado,
+     un marco de línea fina que se dibuja al cargar. Con el ratón, foto y
+     marco se mueven en sentidos opuestos (--mx/--my, de -1 a 1, desde JS). */
+  .me {
+    --slant: polygon(16% 0, 100% 0, 84% 100%, 0 100%);
+    --shift: 1.25rem;
+    --mx: 0; --my: 0;
+    position: relative; isolation: isolate;
+    margin: 0 var(--shift) var(--shift) 0;
+    /* la foto es 4:5: su ancho sale de la altura que queda bajo la cabecera */
+    width: min(100% - var(--shift), (100svh - var(--logo) - 6rem) * .8); justify-self: end;
+  }
+  .me .frame {
+    position: absolute; inset: 0; z-index: -1;
+    width: 100%; height: 100%; overflow: visible;
+    color: var(--accent);
+    transform: translate(calc(var(--shift) + var(--mx) * 10px), calc(var(--shift) + var(--my) * 10px));
+    transition: transform .6s cubic-bezier(.2,.7,.2,1);
+    /* va flotando sin parar alrededor de la foto; usa `translate`
+       para no pisar el `transform` del ratón */
+    animation: frame-float 9s 2s ease-in-out infinite;
+  }
+  @keyframes frame-float {
+    0%, 100% { translate: 0 0; }
+    25%      { translate: .6rem -.5rem; }
+    50%      { translate: -.3rem -.9rem; }
+    75%      { translate: -.7rem .2rem; }
+  }
+  .me .frame polygon {
+    fill: none; stroke: currentColor; stroke-width: 1.5;
+    stroke-dasharray: 1; stroke-dashoffset: 1;
+    animation: frame-draw 1.6s .5s cubic-bezier(.6,0,.2,1) forwards;
+  }
+  @keyframes frame-draw { to { stroke-dashoffset: 0; } }
+  .me .pic {
+    clip-path: var(--slant);
+    transform: translate(calc(var(--mx) * -6px), calc(var(--my) * -6px));
+    transition: transform .6s cubic-bezier(.2,.7,.2,1);
+    animation: me-in 1s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes me-in { from { clip-path: polygon(16% 0, 16% 0, 0 100%, 0 100%); } }
+  /* la foto es una captura del móvil: el recorte quita la barra de estado y la de abajo */
+  .me img {
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
+    object-fit: cover; object-position: 50% 54%;
+    animation: me-drift 14s ease-in-out infinite alternate;
+  }
+  @keyframes me-drift { from { transform: scale(1.08) translate(1%, 1%); } to { transform: scale(1) translate(0, 0); } }
+  @media (min-width: 48.01rem) and (max-height: 760px) {
+    .intro p { font-size: 1.0625rem; line-height: 1.6; margin-top: 1.1rem; }
+    .intro p + p { margin-top: .75rem; }
+    .intro .cta { margin-top: 1.5rem; }
+  }
+  @media (max-width: 48rem) {
+    .intro { grid-template-columns: 1fr; }
+    .me { order: -1; max-width: min(18rem, 100% - var(--shift)); --shift: .9rem; width: auto; justify-self: stretch; }
   }
 
   .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: .5rem;
+    display: inline-block;
+    padding: .75rem 1.35rem;
     border-radius: 999px;
-    padding: .8rem 1.5rem;
-    font-size: .8125rem;
-    font-weight: 600;
-    letter-spacing: .03em;
-    border: 1px solid transparent;
-    transition: background .22s ease, color .22s ease, border-color .22s ease, transform .22s ease;
+    background: var(--ink);
+    color: var(--paper);
+    font: 500 .9375rem/1 var(--sans);
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
   }
-  .btn-solid { background: var(--claret); color: #FBF7F2; }
-  .btn-solid:hover { background: #73231F; transform: translateY(-1px); }
-  .btn-line { border-color: var(--hair); color: var(--ink); }
-  .btn-line:hover { border-color: var(--ink); transform: translateY(-1px); }
-
-  /* ---------- cabecera ---------- */
-  .nav-shell {
-    position: sticky; top: 0; z-index: 40;
-    background: linear-gradient(180deg, var(--bar-2), var(--bar));
-    color: var(--bar-ink);
-    border-bottom: 1px solid rgba(176,138,60,.35);
-  }
-
-  .nav-in {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 1.5rem; min-height: var(--nav);
-  }
-
-  .logo { display: flex; align-items: center; gap: .7rem; }
-  .logo svg { display: block; flex: none; }
-  .logo-txt { display: flex; flex-direction: column; line-height: 1.05; }
-  .logo-name { font-family: var(--serif); font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; }
-  .logo-sub { font-size: .5625rem; letter-spacing: .22em; text-transform: uppercase; color: var(--bar-ink-2); }
-
-  .nav-links { display: flex; align-items: center; gap: 1.5rem; }
-  .nav-links a {
-    position: relative;
-    font-size: .875rem;
-    color: var(--bar-ink-2);
-    padding-block: .3rem;
-    transition: color .2s ease;
-  }
-  .nav-links a::after {
-    content: "";
-    position: absolute;
-    left: 0; right: 0; bottom: 0;
-    height: 1px;
-    background: var(--brass);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform .28s cubic-bezier(.2,.7,.25,1);
-  }
-  .nav-links a:hover { color: var(--bar-ink); }
-  .nav-links a:hover::after { transform: scaleX(1); }
-
-  .nav-status {
-    display: inline-flex; align-items: center; gap: .45rem;
-    font-size: .6875rem; letter-spacing: .13em; text-transform: uppercase;
-    color: var(--bar-ink-2);
-    padding-right: 1.5rem;
-    border-right: 1px solid var(--bar-hair);
-    margin-right: 1.5rem;
-  }
-  .nav-status i {
-    width: 6px; height: 6px; border-radius: 50%;
-    background: #7FA86B;
-    box-shadow: 0 0 0 0 rgba(127,168,107,.6);
-    animation: pulse 2.6s ease-out infinite;
-  }
-  @keyframes pulse {
-    0%   { box-shadow: 0 0 0 0 rgba(127,168,107,.55); }
-    70%  { box-shadow: 0 0 0 7px rgba(127,168,107,0); }
-    100% { box-shadow: 0 0 0 0 rgba(127,168,107,0); }
-  }
-
-  .nav-cta {
-    background: var(--sand);
-    color: #2A2116;
-    border-color: rgba(0,0,0,.08);
-  }
-  .nav-cta:hover { background: var(--sand-2); transform: translateY(-1px); }
-
-  @media (max-width: 64rem) { .nav-links, .nav-status { display: none; } }
-
-  /* ---------- portada ---------- */
-  .hero {
-    position: relative;
-    min-height: calc(100svh - var(--nav));
-    display: flex;
-    align-items: center;
-    padding-block: clamp(1.75rem, 3.5vw, 3rem);
-    overflow: hidden;
-    border-bottom: 1px solid var(--hair-2);
-  }
-
-  .hero::before {
-    content: "";
-    position: absolute; inset: 0;
-    background-image:
-      repeating-linear-gradient(to right, var(--hair-2) 0 1px, transparent 1px 5rem),
-      repeating-linear-gradient(to bottom, var(--hair-2) 0 1px, transparent 1px 5rem);
-    -webkit-mask-image: radial-gradient(ellipse 80% 75% at 35% 45%, #000, transparent 80%);
-    mask-image: radial-gradient(ellipse 80% 75% at 35% 45%, #000, transparent 80%);
-    opacity: .75;
-    pointer-events: none;
-  }
-
-  .hero .wrap { position: relative; z-index: 2; width: 100%; }
-
-  .hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
-    gap: clamp(1.75rem, 4vw, 3.5rem);
-    align-items: center;
-  }
-  @media (max-width: 68rem) { .hero-grid { grid-template-columns: 1fr; } }
-
-  .hero h1 {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: clamp(2rem, 3.7vw, 3.35rem);
-    letter-spacing: -.02em;
-    line-height: 1.06;
-    margin-block: 1.1rem 1rem;
-    max-width: 16ch;
-  }
-  .hero h1 em { font-style: italic; font-weight: 400; color: var(--claret); }
-
-  .hero-lead { max-width: 46ch; color: var(--ink-2); font-size: .9375rem; }
-  .hero-actions { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: .75rem; }
-
-  /* ---------- lámina ---------- */
-  .figure-stage {
-    perspective: 1100px;
-    perspective-origin: 50% 42%;
-    max-width: 30rem;
-    margin-left: auto;
-  }
-  @media (max-width: 68rem) {
-    .figure-stage { max-width: 34rem; margin-inline: auto; }
-  }
-
-  .figure {
-    position: relative;
-    margin: 0;
-    transform-style: preserve-3d;
-    transform: rotateX(var(--rx, 2.4deg)) rotateY(var(--ry, -3.6deg));
-  }
-
-  /* el volteo: anverso con la lámina, reverso con la ficha.
-     Con un pellizco de escala a mitad de giro, que es como se
-     mueve una ficha de verdad al darle la vuelta. */
-  .flip {
-    position: relative;
-    transform-style: preserve-3d;
-  }
-  .flip.to-back  { animation: toBack  1.05s linear forwards; }
-  .flip.to-front { animation: toFront 1.05s linear forwards; }
-
-  /* cada tramo lleva su curva: acelera hasta el canto y frena
-     al salir, de modo que el giro entero sale continuo */
-  @keyframes toBack {
-    0%   { transform: rotateY(0deg)   scale(1);   animation-timing-function: cubic-bezier(.45,0,.85,.5); }
-    50%  { transform: rotateY(90deg)  scale(.95); animation-timing-function: cubic-bezier(.15,.5,.55,1); }
-    100% { transform: rotateY(180deg) scale(1); }
-  }
-  @keyframes toFront {
-    0%   { transform: rotateY(180deg) scale(1);   animation-timing-function: cubic-bezier(.45,0,.85,.5); }
-    50%  { transform: rotateY(270deg) scale(.95); animation-timing-function: cubic-bezier(.15,.5,.55,1); }
-    100% { transform: rotateY(360deg) scale(1); }
-  }
-
-  /* mientras gira, la inclinación del ratón se aparta */
-  .figure.no-tilt {
-    transform: rotateX(0deg) rotateY(0deg);
-    transition: transform .3s ease;
-  }
-
-  /* solo se ve la lámina activa */
-  .slide { display: none; }
-  .slide.is-on { display: block; }
-
-  /* en el reverso, la lámina activa ha de ocupar todo el alto:
-     si no, la ficha mide lo que mide su texto y deja hueco abajo */
-  .face-back .slide.is-on { height: 100%; }
-
-  .face {
-    position: relative;
-    border: 1px solid var(--hair);
-    border-radius: var(--r);
-    background: var(--card);
-    padding: .6rem;
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-    box-shadow:
-      0 1px 0 rgba(255,255,255,.7) inset,
-      0 8px 16px -12px rgba(20,24,28,.28),
-      0 34px 62px -34px rgba(20,24,28,.45);
-  }
-
-  /* el reverso: un presupuesto en papel de ticket.
-     Sin bandas de color: filetes de puntos, importes alineados
-     y el borde inferior dentado. */
-  .face-back {
-    position: absolute;
-    inset: 0;
-    transform: rotateY(180deg);
-    padding: 0;
-    overflow: hidden;
-    border-radius: var(--r);
-    background: var(--card);
-    color: var(--ink);
-  }
-
-  .face-back .slide.is-on { height: 100%; }
-
-  .tk {
-    position: relative;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    padding: clamp(.9rem, 2.4vw, 1.3rem) clamp(1rem, 2.6vw, 1.5rem) 1.1rem;
-  }
-
-  /* papel de ticket: retícula finísima que se desvanece */
-  .tk::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: .55;
-    background-image:
-      repeating-linear-gradient(to bottom, var(--hair-2) 0 1px, transparent 1px 2.5rem);
-    -webkit-mask-image: linear-gradient(to bottom, #000, transparent 85%);
-    mask-image: linear-gradient(to bottom, #000, transparent 85%);
-  }
-  .tk > * { position: relative; z-index: 1; }
-
-  .tk-head { text-align: center; display: flex; flex-direction: column; gap: .1rem; }
-  .tk-brand {
-    font-size: .5625rem;
-    font-weight: 600;
-    letter-spacing: .3em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-  .tk-meta {
-    font-size: .5625rem;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-
-  .tk-rule {
-    height: 0;
-    border-top: 1px dashed rgba(20,24,28,.3);
-    margin-block: .55rem;
-  }
-
-  .tk-rows {
-    margin: 0;
-    flex: 1;
-    min-height: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-  }
-  .tk-rows > div {
-    display: flex;
-    align-items: baseline;
-    gap: .45rem;
-    font-size: .76rem;
-    line-height: 1.35;
-  }
-  .tk-rows dt { color: var(--ink-3); white-space: nowrap; }
-  .tk-rows i {
-    flex: 1;
-    min-width: .75rem;
-    border-bottom: 1px dotted rgba(20,24,28,.3);
-    transform: translateY(-.22em);
-  }
-  .tk-rows dd { margin: 0; text-align: right; }
-
-  .tk-total {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: .75rem;
-  }
-  .tk-total-lbl {
-    font-size: .625rem;
-    font-weight: 600;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    color: var(--ink-2);
-  }
-
-  .tk-note {
-    margin-top: .5rem;
-    text-align: center;
-    font-family: var(--serif);
-    font-style: italic;
-    font-size: .8125rem;
-    line-height: 1.4;
-    color: var(--ink-3);
-  }
-
-  /* sello de goma, marcado en medio del papel y por debajo del texto */
-  .tk-stamp {
-    position: absolute;
-    left: 50%;
-    top: 52%;
-    z-index: 0;
-    transform: translate(-50%, -50%) rotate(-9deg);
-    border: 2.5px solid var(--claret);
-    border-radius: 3px;
-    padding: .35rem .9rem;
-    font-size: .875rem;
-    font-weight: 700;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    white-space: nowrap;
-    color: var(--claret);
-    opacity: .13;
-  }
-
-  /* borde dentado, como un ticket arrancado */
-  .tk-edge {
-    position: absolute;
-    left: 0; right: 0; bottom: -1px;
-    height: 9px;
-    z-index: 3;
-    background-image:
-      linear-gradient(45deg,  var(--paper) 50%, transparent 50%),
-      linear-gradient(-45deg, var(--paper) 50%, transparent 50%);
-    background-size: 13px 13px;
-    background-repeat: repeat-x;
-    background-position: 0 bottom;
-  }
-
-  .back-title {
-    font-family: var(--serif);
-    font-size: clamp(1.2rem, 2.4vw, 1.55rem);
-    letter-spacing: -.018em;
-    line-height: 1.15;
-  }
-  .back-price {
-    font-family: var(--serif);
-    font-size: clamp(1.15rem, 2.4vw, 1.5rem);
-    line-height: 1.05;
-    color: var(--claret);
-    font-variant-numeric: tabular-nums;
-  }
-
-  /* las filas del reverso se escriben al voltearse */
-  .flip.to-back .face-back .ap { animation: ap .6s ease forwards; }
-
-  .facts-static { display: none; }
-
-  /* hoja de debajo, para que se vea que hay papel apilado */
-  .figure::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    border: 1px solid var(--hair-2);
-    border-radius: var(--r);
-    background: var(--card);
-    transform: translateZ(-28px) translate(11px, 13px) rotate(1.2deg);
-    box-shadow: 0 26px 46px -32px rgba(20,24,28,.55);
-    transition: opacity .3s ease;
-  }
-
-  /* mientras gira, la hoja de debajo estorba: la lámina la atravesaría */
-  .figure.no-tilt::before { opacity: 0; }
-
-  /* brillo del papel, se desplaza con la inclinación */
-  .face::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: var(--r);
-    pointer-events: none;
-    background: linear-gradient(
-      115deg,
-      rgba(255,255,255,.55) 0%,
-      rgba(255,255,255,.10) 34%,
-      rgba(255,255,255,0) 55%,
-      rgba(20,24,28,.05) 100%);
-    opacity: var(--sheen, .75);
-  }
-  .figure-in { border: 1px solid var(--hair-2); padding: .9rem .9rem .5rem; }
-  .figure svg { display: block; width: 100%; height: auto; }
-  .figure-cap {
-    display: flex; justify-content: space-between; gap: 1rem;
-    margin-top: .65rem; padding-top: .55rem;
-    border-top: 1px solid var(--hair-2);
-    font-size: .6875rem; color: var(--ink-3);
-  }
-  .figure-cap em { font-family: var(--serif); font-style: italic; color: var(--ink-2); }
-
-  .facts { margin: 1.1rem 0 0 auto; max-width: 30rem; border-top: 1px solid var(--hair); }
-  .facts div {
-    display: flex; justify-content: space-between; gap: 1.25rem;
-    padding-block: .45rem;
-    border-bottom: 1px solid var(--hair-2);
-    font-size: .8125rem;
-  }
-  @media (max-width: 68rem) { .facts { max-width: 34rem; margin-inline: auto; } }
-  .facts dt { color: var(--ink-3); }
-  .facts dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
-
-  /* trazado del dibujo: cada path lleva pathLength="100",
-     así el trazo dura lo mismo mida lo que mida */
-  .ink { stroke-dasharray: 100; stroke-dashoffset: 100; }
-  .ap  { opacity: 0; }
-
-  /* la animación solo corre cuando la cara lleva .play,
-     así se puede rebobinar quitando y poniendo la clase */
-  .play .ink { animation: ink .96s cubic-bezier(.25,.7,.3,1) forwards; }
-  .play .ap  { animation: ap .42s ease forwards; }
-
-  @keyframes ink { to { stroke-dashoffset: 0; } }
-  @keyframes ap  { to { opacity: 1; } }
+  .btn:hover { background: var(--accent); }
 
   /* ---------- secciones ---------- */
-  .sec { padding-block: clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--hair-2); }
-  /* Trabajos en tono medio, entre el papel y el marrón */
-  .sec-1 {
-    background: linear-gradient(178deg, #DCD1BC 0%, #D3C7B0 100%);
-    border-top-color: rgba(20,24,28,.14);
-  }
-  .sec-1 .lbl,
-  .sec-1 .sec-head p { color: #6B6154; }
-  .sec-1 .tile-specs dt { color: #7A705F; }
+  section { padding-block: clamp(3rem, 8vw, 5rem); border-top: 1px solid var(--hair); }
+  section > .wrap > h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); margin-bottom: 2rem; }
 
-  .sec-2 { background: #F7F3E9; }
-  .sec-3 { background: #FAF7EF; }
-
-  .sec-head {
-    max-width: 46rem;
-    margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
+  /* ---------- trabajos ----------
+     Abanico de ventanas de navegador, abiertas como cartas en la mano.
+     Cada una tiene su sitio (--s: -2 … 2, puesto desde el JS) y la
+     elegida sale hacia delante. Las pestañas o un clic la eligen. */
+  .works { text-align: center; overflow-x: clip; }
+  section h2.big {
+    margin: 1rem 0 0;
+    font-weight: 400; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1;
+    text-transform: uppercase; letter-spacing: -.01em;
   }
-  .sec-head .lbl { display: block; margin-bottom: .8rem; font-size: .75rem; letter-spacing: .2em; }
-
-  .sec-head h2 {
-    font-family: var(--serif);
-    font-size: clamp(2.15rem, 4.8vw, 3.6rem);
-    letter-spacing: -.02em;
-    max-width: 22ch;
+  .fan {
+    position: relative; margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    width: min(56%, 32rem); aspect-ratio: 15 / 8; /* la barra + una captura de 2,2:1, sin recortes */
+    perspective: 1600px;
   }
-  .sec-head p { margin-top: .85rem; color: var(--ink-2); max-width: 56ch; font-size: 1.0625rem; }
-
-  /* ---------- trabajos ---------- */
-  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: clamp(1rem, 2.5vw, 1.75rem); }
-
-  .tile {
-    display: block;
-    border: 1px solid var(--hair-2);
-    border-radius: 1.15rem;
-    background: var(--card);
-    overflow: hidden;
-    box-shadow:
-      0 1px 2px rgba(20,24,28,.04),
-      0 18px 40px -30px rgba(20,24,28,.45);
-    transition: border-color .3s ease, transform .35s cubic-bezier(.2,.7,.25,1), box-shadow .35s ease;
-  }
-  .tile:hover {
-    border-color: var(--hair);
-    transform: translateY(-5px);
-    box-shadow:
-      0 3px 8px rgba(20,24,28,.05),
-      0 34px 66px -34px rgba(20,24,28,.5);
-  }
-
-  .tile-fig {
-    position: relative;
-    aspect-ratio: 16 / 10;
-    display: grid; place-items: center; padding: 1.5rem;
-    background: var(--paper-3);
-    border-bottom: 1px solid var(--hair-2);
-    overflow: hidden;
-  }
-
-  /* rótulo grande sobre blanco; la captura entra al pasar el ratón */
-  .tile-fig-shot {
-    padding: 0;
-    background: #FFFFFF;
-  }
-
-  /* curvas de nivel: la topografía de dos islas, que es de lo
-     que va OVIS. Respiran hacia fuera muy despacio. */
-  .tile-fig-shot::before {
-    content: "";
-    position: absolute;
-    inset: -6rem;
-    z-index: 0;
-    pointer-events: none;
-    background-image:
-      repeating-radial-gradient(circle at 26% 62%,
-        transparent 0 15px, rgba(20,24,28,.075) 15px 16px),
-      repeating-radial-gradient(circle at 78% 30%,
-        transparent 0 21px, rgba(20,24,28,.055) 21px 22px),
-      repeating-linear-gradient(to bottom, rgba(20,24,28,.03) 0 1px, transparent 1px 2.5rem);
-    animation: relieve 34s ease-in-out infinite;
-  }
-  @keyframes relieve {
-    0%   { transform: scale(1)    translate3d(0, 0, 0); }
-    50%  { transform: scale(1.09) translate3d(-1%, -1.5%, 0); }
-    100% { transform: scale(1)    translate3d(0, 0, 0); }
-  }
-
-  /* barrido cálido que cruza el rótulo */
-  .tile-fig-shot::after {
-    content: "";
-    position: absolute;
-    top: -20%;
-    bottom: -20%;
-    width: 55%;
-    z-index: 0;
-    pointer-events: none;
-    background: radial-gradient(ellipse at center, rgba(176,138,60,.14), transparent 70%);
-    animation: sweep 11s ease-in-out infinite;
-  }
-  @keyframes sweep {
-    0%   { transform: translateX(-70%); }
-    50%  { transform: translateX(190%); }
-    100% { transform: translateX(-70%); }
-  }
-
-  .tile-word-wrap {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: .4rem;
-    padding-inline: 1.25rem;
-    text-align: center;
-    transition: opacity .4s ease, transform .55s cubic-bezier(.2,.7,.25,1);
-  }
-  .tile:hover .tile-word-wrap { opacity: 0; transform: scale(.9); filter: blur(3px); }
-
-  .tile-word {
-    font-family: "Archivo", var(--sans);
-    font-weight: 900;
-    font-stretch: 115%;
-    font-size: clamp(3.6rem, 13vw, 6.5rem);
-    line-height: .86;
-    letter-spacing: -.055em;
-    text-transform: uppercase;
-    color: var(--ink);
-  }
-  .tile-word-sm { font-size: clamp(2rem, 6.4vw, 3.25rem); letter-spacing: -.04em; }
-
-  /* cada letra late, con retardo, de izquierda a derecha */
-  .tile-word b {
-    display: inline-block;
-    font-weight: inherit;
-    transform-origin: 50% 70%;
-    animation: latido 3.4s ease-in-out infinite;
-  }
-  .tile-word b:nth-child(2) { animation-delay: .13s; }
-  .tile-word b:nth-child(3) { animation-delay: .26s; }
-  .tile-word b:nth-child(4) { animation-delay: .39s; }
-
-  @keyframes latido {
-    0%, 54%, 100% { transform: scale(1)     translateY(0); }
-    60%           { transform: scale(1.075) translateY(-.02em); }
-    66%           { transform: scale(1)     translateY(0); }
-    72%           { transform: scale(1.045) translateY(-.01em); }
-    80%           { transform: scale(1)     translateY(0); }
-  }
-
-  .tile-word-sub {
-    font-size: .6875rem;
-    letter-spacing: .13em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    max-width: 26ch;
-  }
-
-  /* Herbeta: el rótulo es más largo y el fondo, hojarasca */
-  .tile-fig-bosc::before {
-    background-image:
-      repeating-radial-gradient(ellipse 60% 40% at 30% 70%,
-        transparent 0 13px, rgba(46,72,60,.08) 13px 14px),
-      repeating-radial-gradient(ellipse 50% 70% at 76% 26%,
-        transparent 0 19px, rgba(46,72,60,.06) 19px 20px),
-      repeating-linear-gradient(to bottom, rgba(20,24,28,.03) 0 1px, transparent 1px 2.5rem);
-  }
-  .tile-word b:nth-child(5) { animation-delay: .52s; }
-  .tile-word b:nth-child(6) { animation-delay: .65s; }
-  .tile-word b:nth-child(7) { animation-delay: .78s; }
-
-  /* sin ratón no hay hover: la captura se ve siempre, con el rótulo encima */
-  @media (hover: none) {
-    .tile-shot { opacity: 1; transform: none; }
-    .tile-fig-shot .tile-word-wrap {
-      padding: .9rem 1.25rem;
-      border-radius: .6rem;
-      background: rgba(251,250,246,.9);
-    }
-    .tile-fig-shot .tile-word { font-size: clamp(2rem, 9vw, 3rem); }
-  }
-
-  .tile-shot {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 0;
-    display: block;
-    opacity: 0;
-    transform: scale(1.22);
-    transition: opacity .4s ease, transform 1.15s cubic-bezier(.16,.75,.24,1);
-  }
-  .tile:hover .tile-shot { opacity: 1; transform: scale(1); }
-  .tile-fig::before {
-    content: "";
+  .win {
     position: absolute; inset: 0;
-    background-image:
-      repeating-linear-gradient(to right, var(--hair-2) 0 1px, transparent 1px 2.5rem),
-      repeating-linear-gradient(to bottom, var(--hair-2) 0 1px, transparent 1px 2.5rem);
+    display: flex; flex-direction: column;
+    border-radius: 12px; overflow: hidden;
+    background: #FBFAF7; border: 1px solid rgba(255,255,255,.9);
+    box-shadow: 0 30px 60px -20px rgba(22,25,28,.28), 0 6px 18px rgba(22,25,28,.08);
+    text-decoration: none; color: inherit;
+    transition: transform .8s cubic-bezier(.2,.7,.2,1), opacity .8s, filter .8s;
+    cursor: pointer;
   }
-  .tile-name {
-    position: relative;
-    font-family: var(--serif); font-weight: 700;
-    font-size: clamp(1.85rem, 4.4vw, 2.9rem);
-    letter-spacing: -.02em; line-height: 1; text-align: center;
-    transition: color .25s ease;
+  .win {
+    --s: 0; --a: 0; --x: 22%;
+    transform: translateX(calc(var(--s) * var(--x))) translateY(calc(var(--a) * 5%)) translateZ(-120px)
+               rotateY(calc(var(--s) * -10deg)) rotate(calc(var(--s) * 3deg));
+    filter: saturate(.7) brightness(1.03);
   }
-  .tile-fignum { position: absolute; top: .8rem; left: 1rem; z-index: 2; }
-
-  .tile-fig-shot .tile-fignum {
-    padding: .12rem .45rem;
-    border-radius: 2px;
-    background: rgba(251,250,246,.88);
-    color: var(--ink-2);
+  .win[data-on] {
+    transform: translateX(calc(var(--s) * var(--x))) translateY(-4%) rotate(calc(var(--s) * 1.5deg));
+    filter: none;
   }
-
-  .tile-body { padding: 1.15rem 1.35rem 1.35rem; display: flex; flex-direction: column; gap: .75rem; }
-  .tile-body h3 { font-family: var(--sans); font-weight: 500; font-size: .9375rem; line-height: 1.55; color: var(--ink-2); }
-
-  .tile-specs { margin: 0; border-top: 1px solid var(--hair-2); padding-top: .75rem; display: grid; gap: .25rem; }
-  .tile-specs div { display: flex; justify-content: space-between; gap: 1rem; font-size: .8125rem; }
-  .tile-specs dt { color: var(--ink-3); }
-  .tile-specs dd { margin: 0; text-align: right; }
-  .tile-specs .go { color: var(--claret); font-weight: 500; }
-
-  /* ---------- servicios ---------- */
-  .svc {
-    display: grid;
-    grid-template-columns: 2.75rem minmax(0, .85fr) minmax(0, 1.15fr) auto;
-    gap: clamp(1rem, 3vw, 2.5rem);
-    align-items: baseline;
-    padding-block: clamp(1.25rem, 2.6vw, 1.75rem);
-    border-bottom: 1px solid var(--hair-2);
-    transition: background .25s ease;
+  .win[data-on]:hover { transform: translateX(calc(var(--s) * var(--x))) translateY(-6%) rotate(calc(var(--s) * 1.5deg)); }
+  .win .bar {
+    flex: none; display: flex; align-items: center; gap: .4rem;
+    padding: .6rem .8rem; background: #F4F2EC; border-bottom: 1px solid var(--hair);
   }
-  .svc:first-of-type { border-top: 1px solid var(--hair); }
-  .svc:hover { background: rgba(251,250,246,.75); }
-  .svc h3 { font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.625rem); letter-spacing: -.015em; }
-  .svc p { color: var(--ink-2); font-size: .9375rem; max-width: 46ch; }
-  .svc-price { font-family: var(--serif); font-size: 1.0625rem; color: var(--claret); white-space: nowrap; font-variant-numeric: tabular-nums; }
-  @media (max-width: 62rem) {
-    .svc { grid-template-columns: 2.25rem 1fr; }
-    .svc-price { grid-column: 2; }
+  .win .bar i { width: .6rem; height: .6rem; border-radius: 50%; background: #E0A196; }
+  .win .bar i:nth-child(2) { background: #E8C98A; }
+  .win .bar i:nth-child(3) { background: #9CC9B4; }
+  .win .bar span {
+    margin-left: .6rem; padding: .15rem .7rem; border-radius: 6px;
+    background: rgba(22,25,28,.05); font-size: .75rem; color: var(--ink-2);
   }
+  .win img { flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: top center; display: block; }
 
-  /* ---------- servicios: tres tarjetas, de una pantalla ---------- */
-  .sec-tight { padding-block: clamp(2.25rem, 5vw, 3.5rem); }
-  .sec-tight .sec-head { margin-bottom: clamp(1.25rem, 3vw, 2rem); }
-
-  .svc-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-    gap: clamp(.9rem, 2vw, 1.5rem);
+  .tabs {
+    display: inline-flex; flex-wrap: wrap; justify-content: center; gap: .25rem;
+    margin-top: clamp(3rem, 7vw, 4.5rem); padding: .35rem; border-radius: 999px; /* las ventanas de fuera bajan */
+    background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.85);
+    box-shadow: 0 6px 24px rgba(22,25,28,.06);
   }
-
-  .svc-card {
-    display: flex;
-    flex-direction: column;
-    gap: .55rem;
-    padding: clamp(1.1rem, 2.4vw, 1.6rem);
-    background: var(--card);
-    border: 1px solid var(--hair-2);
-    border-radius: 1.15rem;
-    box-shadow: 0 1px 2px rgba(20,24,28,.04), 0 16px 34px -30px rgba(20,24,28,.4);
-    transition: transform .3s cubic-bezier(.2,.7,.25,1), box-shadow .3s ease;
+  .tabs button {
+    font: 500 .9375rem/1 var(--sans); color: var(--ink-2);
+    padding: .7rem 1.1rem; border: 0; border-radius: 999px; background: none; cursor: pointer;
   }
-  .svc-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 3px 8px rgba(20,24,28,.05), 0 28px 54px -32px rgba(20,24,28,.45);
+  .tabs button:hover { color: var(--ink); }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+
+  .work-info { max-width: var(--measure); margin: 2rem auto 0; }
+  .work-info[hidden] { display: none; }
+  .work-info h3 { font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.4rem); }
+  .work-info .sub { margin-top: .35rem; font-size: .9375rem; color: var(--ink-3); }
+  .work-info p:not(.sub) { margin-top: .9rem; color: var(--ink-2); }
+  .work-info .btn { margin-top: 1.5rem; }
+  .work-info:not([hidden]) { animation: info-in .5s ease both; }
+  @keyframes info-in { from { opacity: 0; transform: translateY(8px); } }
+
+  @media (max-width: 40rem) {
+    .fan { width: 72%; }
+    .win { --x: 8%; }
+    .tabs { border-radius: 1.6rem; } /* en móvil las pestañas salen en dos filas */
   }
 
-  .svc-num {
-    font-family: var(--serif);
-    font-style: italic;
-    font-size: 1.15rem;
-    color: var(--claret);
-    line-height: 1;
+  /* ---------- precios ---------- */
+  .prices-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 3rem; }
+  #precios > .wrap { max-width: 76rem; }
+  .prices-head h2.big { margin: 0; }
+  .prices-head p { max-width: 23rem; color: var(--ink-2); font-size: .9375rem; }
+  .plans {
+    margin: clamp(2rem, 5vw, 3rem) 0 0; padding: 0; list-style: none;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr)); gap: 1.5rem; align-items: stretch;
   }
-  .svc-card h3 {
-    font-family: var(--serif);
-    font-size: clamp(1.15rem, 2.1vw, 1.4rem);
-    letter-spacing: -.015em;
+  /* cada tarjeta tiene su tono: --tone (fondo de chapas y checks) y --tone-ink */
+  .plan {
+    --tone: #DDEBE4; --tone-ink: #3E7A62;
+    position: relative; display: flex; flex-direction: column;
+    padding: clamp(1.5rem, 3vw, 2rem);
+    border-radius: 22px;
+    background: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.9);
+    box-shadow: 0 24px 50px -24px rgba(22,25,28,.18);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s, opacity .4s, filter .4s, background .4s, border-color .4s;
   }
-  .svc-card p { color: var(--ink-2); font-size: .875rem; line-height: 1.5; }
-  .svc-card .svc-price {
-    margin-top: auto;
-    padding-top: .8rem;
-    border-top: 1px solid var(--hair-2);
-    font-family: var(--serif);
-    font-size: 1.0625rem;
-    color: var(--claret);
-    font-variant-numeric: tabular-nums;
+  /* la tarjeta elegida se enciende: más blanca, un poco más grande y con un halo de su tono */
+  .plan:hover, .plan:focus-within {
+    transform: translateY(-12px) scale(1.04);
+    background: rgba(255,255,255,.98);
+    border-color: color-mix(in srgb, var(--tone-ink) 50%, transparent);
+    box-shadow:
+      0 0 0 1.5px color-mix(in srgb, var(--tone-ink) 40%, transparent),
+      0 40px 80px -20px color-mix(in srgb, var(--tone-ink) 60%, transparent),
+      0 0 90px 0 color-mix(in srgb, var(--tone-ink) 30%, transparent);
   }
+  .plan.featured:hover, .plan.featured:focus-within { background: linear-gradient(170deg, #FFFDFC, #F4EEFB); }
+  /* al pasar por una tarjeta, su botón se rellena y las otras se apagan, como en un menú */
+  .plan:hover .btn.ghost, .plan:focus-within .btn.ghost { background: var(--ink); color: var(--paper); }
+  @media (hover: hover) {
+    .plans:has(.plan:hover) .plan:not(:hover) { opacity: .4; filter: grayscale(1) blur(.5px); }
+  }
+  .plan.featured {
+    --tone: #F6DCD6; --tone-ink: var(--accent);
+    background: linear-gradient(170deg, rgba(255,250,248,.85), rgba(236,228,246,.75));
+    border-color: rgba(138,46,42,.22);
+  }
+  .plan.monthly { --tone: #E6E2F4; --tone-ink: #5B5490; }
+  .plan .ribbon {
+    position: absolute; top: 0; left: 2rem; translate: 0 -50%;
+    padding: .35rem .75rem; border-radius: 999px;
+    background: var(--accent); color: #fff;
+    font: 500 .6875rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+  }
+  .plan-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .plan h3 { font-size: clamp(1.4rem, 2.2vw, 1.7rem); white-space: nowrap; }
+  .plan .chip {
+    flex: none; padding: .35rem .65rem; border-radius: 999px;
+    background: var(--tone); color: var(--tone-ink);
+    font: 500 .6875rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
+  }
+  .plan .for { margin-top: 1.25rem; font-size: .9375rem; color: var(--ink-2); }
+  .plan .price {
+    margin-top: 1.25rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--hair);
+    display: flex; align-items: baseline; gap: .45rem; flex-wrap: wrap;
+    font-size: .875rem; color: var(--ink-3);
+  }
+  .plan .price strong {
+    font: 400 clamp(2.6rem, 5vw, 3.25rem)/1 var(--serif); color: var(--ink);
+    letter-spacing: -.02em; font-variant-numeric: lining-nums;
+  }
+  .plan.featured .price strong { color: var(--accent); }
+  .plan ul { margin: 1.5rem 0 2rem; padding: 0; list-style: none; display: grid; gap: .7rem; font-size: .9375rem; line-height: 1.4; }
+  .plan ul li { position: relative; padding-left: 1.85rem; }
+  .plan ul li::before, .plan ul li::after {
+    content: ""; position: absolute; left: 0; top: .05rem; width: 1.15rem; height: 1.15rem; border-radius: 50%;
+  }
+  .plan ul li::before { background: var(--tone); }
+  .plan ul li::after {
+    background: var(--tone-ink);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.6 2.6L14 7.5' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.6 2.6L14 7.5' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+  }
+  .plan .btn { margin-top: auto; display: block; text-align: center; padding-block: .95rem; }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
 
-  /* ---------- cierre ---------- */
-  .end h2 { font-family: var(--serif); font-size: clamp(2.1rem, 4.6vw, 3.4rem); letter-spacing: -.022em; max-width: 18ch; }
-  .end h2 em { font-style: italic; font-weight: 400; color: var(--claret); }
-  .end p { margin-top: 1.1rem; max-width: 44ch; color: var(--ink-2); }
-  .end .btn { margin-top: 1.75rem; }
-
-  /* ---------- contacto ---------- */
-  .end { text-align: left; }
-  .end-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
-    gap: clamp(1.75rem, 4vw, 3.5rem);
-    align-items: start;
+  .promise {
+    margin-top: 2rem; padding: 1rem 1.5rem; border-radius: 999px;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2.5rem;
+    background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.85);
+    font-size: .9375rem; color: var(--ink-2);
   }
-  @media (max-width: 60rem) { .end-grid { grid-template-columns: 1fr; } }
+  .promise span { display: inline-flex; align-items: center; gap: .55rem; }
+  .promise svg { width: 1rem; height: 1rem; color: var(--accent); flex: none; }
+  @media (max-width: 40rem) { .promise { border-radius: 18px; } }
 
-  .end-txt .lbl { display: block; margin-bottom: .8rem; font-size: .75rem; letter-spacing: .2em; }
-  .end-txt p { margin-top: 1rem; max-width: 46ch; color: var(--ink-2); }
-
-  .end-list { margin: 1.5rem 0 0; padding: 0; display: grid; gap: .55rem; }
-  .end-list li {
-    list-style: none;
-    padding-left: 1.4rem;
-    position: relative;
-    font-size: .9375rem;
-    color: var(--ink-2);
+  /* ---------- contacto ----------
+     Una franja oscura (granate a tinta) de lado a lado de la página, con
+     el texto a la izquierda y el formulario en una tarjeta blanca. */
+  #contacto {
+    position: relative; overflow: hidden; isolation: isolate;
+    border-top: 0; padding-block: clamp(1rem, 3vh, 2.5rem);
+    /* contacto + pie caben en una pantalla de portátil, dejando ver
+       una franja de la sección clara de arriba (3rem) */
+    min-height: calc(100vh - var(--pie) - 3rem); min-height: calc(100svh - var(--pie) - 3rem);
+    display: flex; align-items: center; scroll-margin-top: 3rem;
+    background: linear-gradient(135deg, #4A2422 0%, #2A1B1C 45%, #16191C 100%);
+    color: #F6F4EF;
   }
-  .end-list li::before {
-    content: "";
-    position: absolute;
-    left: 0; top: .5em;
-    width: .45rem; height: .45rem;
-    border: 1px solid var(--claret);
-    transform: rotate(45deg);
+  #contacto > .wrap { max-width: 76rem; width: 100%; min-width: 0; }
+  .contact-panel {
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center;
   }
-  .end-list b { color: var(--ink); font-weight: 600; }
-
-  .end-mail {
-    display: inline-block;
-    margin-top: 1.5rem;
-    font-family: var(--serif);
-    font-size: clamp(1.15rem, 2.2vw, 1.5rem);
-    color: var(--claret);
-    border-bottom: 1px solid rgba(138,46,42,.35);
-    padding-bottom: 2px;
+  /* círculo de luz arriba a la izquierda y la cinta de seda, muy tenue */
+  #contacto::before {
+    content: ""; position: absolute; z-index: -1;
+    width: 34rem; height: 34rem; left: -10rem; top: -14rem; border-radius: 50%;
+    background: rgba(255,255,255,.05);
   }
-  .end-mail:hover { border-bottom-color: var(--claret); }
+  #contacto::after {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: url(img/ondas.svg) center / cover no-repeat; opacity: .12;
+  }
+  .contact-txt .eyebrow { font: 500 .8125rem/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #E8A79B; }
+  .contact-txt h2 { margin-top: 1.1rem; font-weight: 400; font-size: clamp(2.1rem, 3.8vw, 3rem); line-height: 1.05; color: #fff; }
+  .contact-txt > p { margin-top: 1rem; max-width: 30rem; color: rgba(246,244,239,.72); font-size: 1.0625rem; }
+  .contact-txt h2 em { font-style: italic; color: #E8A79B; }
+  /* tres razones para tener web, con icono */
+  .perks { margin: 1.25rem 0 0; padding: 0; list-style: none; display: grid; gap: 1rem; }
+  .perks li { display: flex; gap: 1rem; align-items: flex-start; }
+  .perks svg {
+    flex: none; width: 2.6rem; height: 2.6rem; padding: .65rem; border-radius: 12px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); color: #E8A79B;
+  }
+  .perks strong { display: block; font: 400 1.1875rem/1.25 var(--serif); color: #fff; }
+  .perks span { display: block; margin-top: .15rem; font-size: .9rem; line-height: 1.45; color: rgba(246,244,239,.65); }
+  .contact-list { margin: 1.25rem 0 0; padding: 0; list-style: none; display: grid; gap: 1rem; }
+  .contact-list li { display: flex; align-items: center; gap: .9rem; }
+  .contact-list svg {
+    flex: none; width: 2.25rem; height: 2.25rem; padding: .55rem; border-radius: 50%;
+    background: rgba(255,255,255,.08); color: #E8A79B;
+  }
+  .contact-list a { color: #fff; text-decoration: none; }
+  .contact-list a:hover { text-decoration: underline; text-underline-offset: .2em; }
 
+  /* dos columnas: nombre y correo juntos; el resto ocupa todo el ancho */
   .form {
-    display: grid;
-    gap: .8rem;
-    padding: clamp(1.25rem, 2.8vw, 1.9rem);
-    background: var(--card);
-    border: 1px solid var(--hair-2);
-    border-radius: 1.15rem;
-    box-shadow: 0 1px 2px rgba(20,24,28,.04), 0 20px 44px -32px rgba(20,24,28,.45);
+    position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 1.25rem;
+    padding: clamp(1.25rem, 2.5vw, 1.6rem) clamp(1.25rem, 3vw, 2rem); border-radius: 24px;
+    background: #fff; color: var(--ink);
+    box-shadow: 0 40px 80px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.4);
   }
-  .form-row { display: grid; gap: .3rem; }
-  .form-two { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
-  @media (max-width: 30rem) { .form-two { grid-template-columns: 1fr; } }
+  /* franja de color arriba, con los mismos tonos del fondo de la página */
+  .form::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 5px;
+    background: linear-gradient(90deg, var(--accent), #E8A79B 45%, #CCE2DC 75%, #DCD6F0);
+  }
+  .form-head {
+    grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    padding-bottom: .7rem; border-bottom: 1px solid var(--hair);
+  }
+  .form-head h3 { font-size: 1.35rem; }
+  .form-head p { margin-top: .3rem; font-size: .9375rem; color: var(--ink-2); }
+  .fast {
+    flex: none; display: inline-flex; align-items: center; gap: .5rem;
+    padding: .45rem .85rem; border-radius: 999px;
+    background: rgba(138,46,42,.08); color: var(--accent);
+    font: 500 .75rem/1 var(--mono); letter-spacing: .06em; white-space: nowrap;
+  }
+  .fast i { width: .45rem; height: .45rem; border-radius: 50%; background: #2F9E6A; animation: latido 2s infinite; }
+  @keyframes latido { 0% { box-shadow: 0 0 0 0 rgba(47,158,106,.5); } 70%, 100% { box-shadow: 0 0 0 .45rem rgba(47,158,106,0); } }
 
-  .form label {
-    font-size: .625rem;
-    font-weight: 600;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-    color: var(--ink-3);
+  .form label, .form legend { display: block; margin-bottom: .3rem; font-size: .875rem; font-weight: 600; color: var(--ink); }
+  .form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .form input:not([type=radio]), .form textarea {
+    width: 100%; font: inherit; font-size: 1rem; color: var(--ink);
+    background: #F8F7F4; border: 1px solid rgba(22,25,28,.1); border-radius: 12px;
+    padding: .6rem 1rem;
+    transition: border-color .2s, box-shadow .2s, background .2s;
   }
-  .form input, .form select, .form textarea {
-    font-family: var(--sans);
-    font-size: .9375rem;
-    color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--hair-2);
-    border-radius: .55rem;
-    padding: .6rem .75rem;
-    width: 100%;
-    transition: border-color .2s ease, background .2s ease;
+  .form input:not([type=radio]):hover, .form textarea:hover { border-color: rgba(22,25,28,.22); }
+  .form ::placeholder { color: var(--ink-3); }
+  .form textarea { resize: vertical; min-height: 4.25rem; }
+  .form input:focus, .form textarea:focus {
+    outline: none; background-color: #fff; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(138,46,42,.12);
   }
-  .form textarea { resize: vertical; line-height: 1.5; }
-  .form input:focus, .form select:focus, .form textarea:focus {
-    outline: none;
-    border-color: var(--claret);
-    background: #fff;
+
+  /* opciones como pastillas en vez de un desplegable */
+  .opts { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .form .opt { position: relative; margin: 0; font-weight: 500; cursor: pointer; }
+  .opt input { position: absolute; opacity: 0; pointer-events: none; }
+  .opt span {
+    display: inline-block; padding: .42rem .95rem; border-radius: 999px;
+    background: #F8F7F4; border: 1px solid rgba(22,25,28,.12); font-size: .9375rem;
+    transition: background .2s, color .2s, border-color .2s, transform .2s;
   }
-  .form ::placeholder { color: var(--ink-3); opacity: .75; }
-  .form button { justify-self: start; margin-top: .25rem; cursor: pointer; }
-  .form-note { font-size: .75rem; color: var(--ink-3); }
+  .opt:hover span { border-color: var(--accent); transform: translateY(-1px); }
+  .opt input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .opt input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .form button { grid-column: 1 / -1; width: 100%; margin-top: .15rem; padding-block: .8rem; font-size: 1rem; box-shadow: 0 14px 28px -14px rgba(22,25,28,.6); }
+  .form button span { display: inline-block; margin-left: .35rem; transition: transform .25s; }
+  .form button:hover span { transform: translateX(4px); }
+  .form-fine { grid-column: 1 / -1; margin-top: -.35rem; text-align: center; font-size: .8125rem; color: var(--ink-3); }
+  .form .full { grid-column: 1 / -1; }
+  /* etiqueta y contador en la misma línea */
+  .msg-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .cuenta { margin-bottom: .3rem; font: 500 .75rem/1 var(--mono); color: var(--ink-3); }
+  .form-note { grid-column: 1 / -1; font-size: .875rem; color: var(--ink-2); text-align: center; }
+  .form-note:empty { display: none; }
+  .form button:disabled { opacity: .6; cursor: default; }
+  .hp { display: none; }
+  @media (max-width: 52rem) {
+    .contact-panel { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 34rem) {
+    .form { grid-template-columns: 1fr; }
+    .form-head { flex-wrap: wrap; }
+  }
 
   /* ---------- pie ---------- */
-  .foot { border-top: 1px solid var(--hair-2); padding-block: clamp(2rem, 5vw, 3rem) 1.5rem; font-size: .875rem; color: var(--ink-2); }
-  .foot-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)); gap: 2rem; }
-  @media (max-width: 40rem) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
-  .foot-name { font-family: var(--serif); font-weight: 700; font-size: 1.25rem; color: var(--ink); letter-spacing: -.01em; }
-  .foot-brand p { margin-top: .5rem; max-width: 34ch; }
-  .foot-col { display: flex; flex-direction: column; gap: .4rem; align-items: flex-start; }
-  .foot-h { margin-bottom: .2rem; font-size: .6875rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
-  .foot-col a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid transparent; transition: color .2s ease, border-color .2s ease; }
-  .foot-col a:hover { color: var(--claret); border-bottom-color: currentColor; }
-  .foot-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid var(--hair-2); font-size: .8125rem; color: var(--ink-3); }
-
-  /* ---------- revelado ---------- */
-  .rv { opacity: 0; transform: translateY(.9rem); transition: opacity .7s ease, transform .7s ease; }
-  .rv.in { opacity: 1; transform: none; }
+  footer { min-height: var(--pie); display: flex; align-items: center; padding-block: .75rem; font-size: .875rem; color: rgba(246,244,239,.55); background: #16191C; border-top: 1px solid rgba(255,255,255,.08); }
+  footer .link { color: #E8A79B; }
+  footer .wrap { max-width: 76rem; width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .rv { opacity: 1; transform: none; transition: none; }
-    .ink { stroke-dashoffset: 0; animation: none; }
-    .ap { opacity: 1; animation: none; }
-    .figure { transform: none; }
-    .figure::before { transform: translate(9px, 11px) rotate(1.2deg); }
-    .flip { transition: none; }
-    .face-back { display: none; }
-    .facts-static { display: block; }
-    .tile-fig-shot::before,
-    .tile-fig-shot::after,
-    .tile-word b { animation: none; }
-    .tile:hover .tile-word-wrap { filter: none; }
-    .nav-status i { animation: none; }
-    * { transition-duration: .01ms !important; }
+    .win, .work-info:not([hidden]), .tag.live::before, .plan { transition: none; animation: none; }
+    .me img, .me .pic, .me .frame { animation: none; }
+    .me .frame polygon { animation: none; stroke-dashoffset: 0; }
+    .fast i { animation: none; }
   }
 </style>
 </head>
 <body>
 
-<header class="nav-shell">
-  <div class="wrap nav-in">
-    <a class="logo" href="#top" aria-label="Vestigia Studio, inicio">
-      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
-        <circle cx="17" cy="17" r="16" stroke="var(--bar-hair)" stroke-width="1"/>
-        <circle cx="17" cy="17" r="12.5" stroke="var(--brass)" stroke-width="1"/>
-        <path d="M17 6.5 L21.5 21 L17 27.5 L12.5 21 Z" stroke="var(--bar-ink)" stroke-width="1" fill="none"/>
-        <circle cx="17" cy="17" r="1.7" fill="var(--brass)"/>
-      </svg>
-      <span class="logo-txt">
-        <span class="logo-name">Vestigia</span>
-        <span class="logo-sub">Studio</span>
-      </span>
-    </a>
-
-    <nav class="nav-links">
-      <a href="#trabajos">Trabajos</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-
-    <div style="display:flex;align-items:center;">
-      <span class="nav-status"><i aria-hidden="true"></i> Agenda abierta</span>
-      <a class="btn nav-cta" href="#contacto">Pedir presupuesto</a>
-    </div>
-  </div>
+<header class="wrap top">
+  <a class="brand" href="#" aria-label="Estudi Vilà, inicio"><img src="img/logo_estudi_vila.jpg" width="1000" height="1000" alt=""></a>
+  <nav aria-label="Secciones">
+    <a href="#trabajos">Trabajos</a>
+    <a href="#precios">Precios</a>
+    <a href="#contacto">Contacto</a>
+    <a class="btn" href="#contacto">Pide presupuesto</a>
+  </nav>
 </header>
 
-<main id="top">
+<main>
 
-  <!-- ===================== PORTADA ===================== -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-        <div>
-          <span class="lbl">Diseño web y marca personal · Mallorca</span>
-          <h1>Tu trabajo merece una web <em>a su altura.</em></h1>
-          <p class="hero-lead">
-            Diseñamos la marca y la web de autónomos y pequeños negocios, con el
-            dominio incluido y un precio cerrado desde el primer día. Tú nos cuentas
-            a qué te dedicas; del resto nos encargamos nosotros.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#trabajos">Ver trabajos</a>
-            <a class="btn btn-line" href="#servicios">Servicios y precios</a>
-          </div>
-        </div>
-
-        <div>
-          <div class="figure-stage">
-          <figure class="figure">
-            <div class="flip">
-
-            <div class="face face-front play">
-              <div class="slide is-on" data-i="0">
-                <div class="figure-in">
-                <svg viewBox="0 0 420 300" role="img" aria-label="Maqueta de la web de una consulta profesional">
-                <g fill="none" stroke="var(--ink-3)" stroke-width="1" opacity=".7">
-                  <path class="ink" pathLength="100" style="animation-delay:0.18s;animation-duration:0.78s" d="M18 38 H402 V288 H18 Z"/>
-                </g>
-                <g fill="none" stroke="var(--ink-3)" stroke-width=".8" stroke-dasharray="3 4" opacity=".4">
-                  <path class="ink" pathLength="100" style="animation-delay:0.51s;animation-duration:0.42s" d="M146 38 V288"/>
-                  <path class="ink" pathLength="100" style="animation-delay:0.57s;animation-duration:0.42s" d="M274 38 V288"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:0.84s;animation-duration:0.6s" d="M28 48 H392 V70 H28 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.2s">
-                  <circle cx="41" cy="59" r="5.5" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                  <rect x="52" y="56" width="32" height="5" rx="2.5" fill="var(--ink)" opacity=".8"/>
-                  <g fill="var(--ink-3)" opacity=".6">
-                    <rect x="286" y="57" width="22" height="4" rx="2"/>
-                    <rect x="316" y="57" width="22" height="4" rx="2"/>
-                  </g>
-                  <rect x="348" y="53" width="34" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width="1"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:1.38s;animation-duration:0.72s" d="M220 86 H392 V190 H220 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.8s" fill="none" stroke="var(--ink-3)" stroke-width=".8" opacity=".45">
-                  <path d="M220 86 L392 190 M392 86 L220 190"/>
-                </g>
-                <g fill="var(--ink)" opacity=".82">
-                  <rect class="ap" style="animation-delay:1.56s"  x="28" y="90"  width="168" height="10" rx="3"/>
-                  <rect class="ap" style="animation-delay:1.632s" x="28" y="106" width="140" height="10" rx="3"/>
-                  <rect class="ap" style="animation-delay:1.704s" x="28" y="122" width="100" height="10" rx="3"/>
-                </g>
-                <g fill="var(--ink-3)" opacity=".45">
-                  <rect class="ap" style="animation-delay:2.04s"  x="28" y="176" width="168" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.1s"  x="28" y="186" width="132" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.22s"  x="28"  y="214" width="168" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.28s"  x="28"  y="224" width="150" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.34s"  x="220" y="214" width="172" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.4s"    x="220" y="224" width="140" height="3.5" rx="1.75"/>
-                </g>
-                <text class="ap" style="animation-delay:3.84s" x="28" y="256" font-family="IBM Plex Sans, sans-serif" font-size="7" fill="var(--ink-3)" letter-spacing=".8">OPINIONES</text>
-                <g class="ap" style="animation-delay:4.02s" fill="none" stroke="var(--ink-3)" stroke-width="1" opacity=".7">
-                  <rect x="28"  y="262" width="52" height="18" rx="2"/>
-                  <rect x="88"  y="262" width="52" height="18" rx="2"/>
-                  <rect x="148" y="262" width="52" height="18" rx="2"/>
-                </g>
-                <g fill="none" stroke="var(--claret)" stroke-width=".9">
-                  <path class="ink" pathLength="100" style="animation-delay:3.24s;animation-duration:0.48s" d="M28 32 H392"/>
-                  <path class="ink" pathLength="100" style="animation-delay:3.42s;animation-duration:0.24s" d="M28 27 V37 M392 27 V37"/>
-                </g>
-                <text class="ap" style="animation-delay:3.6s" x="210" y="29" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="var(--claret)" letter-spacing=".6">1 200</text>
-                <path class="ink" pathLength="100" style="animation-delay:4.32s;animation-duration:0.6s"
-                      d="M4 26 V12 Q4 6 10 6 H410 Q416 6 416 12 V26" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                <g class="ap" style="animation-delay:4.8s">
-                  <circle cx="16" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="26" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="36" cy="16" r="2.6" fill="var(--claret)"/>
-                  <rect x="52" y="10" width="168" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width=".9" opacity=".6"/>
-                </g>
-                <rect class="ap" style="animation-delay:5.04s" x="28" y="140" width="60" height="18" rx="9.0" fill="var(--claret)"/>
-                <g class="ap" style="animation-delay:5.28s">
-                  <path d="M96 150 L96 168 L100.5 163.5 L103.5 170 L106 168.8 L103 162.6 L109 162.4 Z"
-                        fill="var(--ink)" stroke="var(--card)" stroke-width="1"/>
-                </g>
-                </svg>
-                </div>
-                <figcaption class="figure-cap">
-                  <span>Lám. I — Web de consulta</span>
-                  <em>Servicios y cita</em>
-                </figcaption>
-              </div>
-              <div class="slide" data-i="1">
-                <div class="figure-in">
-                <svg viewBox="0 0 420 300" role="img" aria-label="Maqueta de una web personal">
-                <g fill="none" stroke="var(--ink-3)" stroke-width="1" opacity=".7">
-                  <path class="ink" pathLength="100" style="animation-delay:0.18s;animation-duration:0.78s" d="M18 38 H402 V288 H18 Z"/>
-                </g>
-                <g fill="none" stroke="var(--ink-3)" stroke-width=".8" stroke-dasharray="3 4" opacity=".4">
-                  <path class="ink" pathLength="100" style="animation-delay:0.51s;animation-duration:0.42s" d="M146 38 V288"/>
-                  <path class="ink" pathLength="100" style="animation-delay:0.57s;animation-duration:0.42s" d="M274 38 V288"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:0.84s;animation-duration:0.6s" d="M28 48 H392 V70 H28 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.2s">
-                  <circle cx="41" cy="59" r="5.5" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                  <rect x="52" y="56" width="32" height="5" rx="2.5" fill="var(--ink)" opacity=".8"/>
-                  <g fill="var(--ink-3)" opacity=".6">
-                    <rect x="286" y="57" width="22" height="4" rx="2"/>
-                    <rect x="316" y="57" width="22" height="4" rx="2"/>
-                  </g>
-                  <rect x="348" y="53" width="34" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width="1"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:1.32s;animation-duration:0.66s" d="M28 86 H148 V206 H28 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.74s" fill="none" stroke="var(--ink-3)" stroke-width=".8" opacity=".45">
-                  <path d="M28 86 L148 206 M148 86 L28 206"/>
-                  <circle cx="88" cy="132" r="16"/>
-                  <path d="M60 176 C64 156, 76 150, 88 150 C100 150, 112 156, 116 176"/>
-                </g>
-                <g fill="var(--ink)" opacity=".82">
-                  <rect class="ap" style="animation-delay:1.56s"  x="164" y="90"  width="150" height="11" rx="3"/>
-                  <rect class="ap" style="animation-delay:1.65s" x="164" y="108" width="104" height="7"  rx="3" fill="var(--ink-3)" opacity=".7"/>
-                </g>
-                <g fill="var(--ink-3)" opacity=".45">
-                  <rect class="ap" style="animation-delay:1.92s" x="164" y="130" width="228" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:1.98s" x="164" y="140" width="210" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:2.04s" x="164" y="150" width="170" height="3.5" rx="1.75"/>
-                </g>
-                <text class="ap" style="animation-delay:2.64s" x="28" y="228" font-family="IBM Plex Sans, sans-serif" font-size="7" fill="var(--ink-3)" letter-spacing=".8">SERVICIOS</text>
-                <g>
-                  <g class="ap" style="animation-delay:2.82s">
-                    <rect x="28" y="236" width="22" height="7" rx="2" fill="var(--claret)" opacity=".8"/>
-                    <rect x="58" y="238" width="334" height="3.5" rx="1.75" fill="var(--ink-3)" opacity=".45"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.91s">
-                    <rect x="28" y="252" width="22" height="7" rx="2" fill="var(--claret)" opacity=".8"/>
-                    <rect x="58" y="254" width="300" height="3.5" rx="1.75" fill="var(--ink-3)" opacity=".45"/>
-                  </g>
-                  <g class="ap" style="animation-delay:3.0s">
-                    <rect x="28" y="268" width="22" height="7" rx="2" fill="var(--claret)" opacity=".8"/>
-                    <rect x="58" y="270" width="322" height="3.5" rx="1.75" fill="var(--ink-3)" opacity=".45"/>
-                  </g>
-                </g>
-                <g fill="none" stroke="var(--claret)" stroke-width=".9">
-                  <path class="ink" pathLength="100" style="animation-delay:3.36s;animation-duration:0.36s" d="M14 86 V206"/>
-                  <path class="ink" pathLength="100" style="animation-delay:3.54s;animation-duration:0.18s" d="M9 86 H19 M9 206 H19"/>
-                </g>
-                <text class="ap" style="animation-delay:3.66s" x="12" y="146" transform="rotate(-90 12 146)" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="var(--claret)" letter-spacing=".6">1 : 1</text>
-                <path class="ink" pathLength="100" style="animation-delay:4.32s;animation-duration:0.6s"
-                      d="M4 26 V12 Q4 6 10 6 H410 Q416 6 416 12 V26" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                <g class="ap" style="animation-delay:4.8s">
-                  <circle cx="16" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="26" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="36" cy="16" r="2.6" fill="var(--claret)"/>
-                  <rect x="52" y="10" width="168" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width=".9" opacity=".6"/>
-                </g>
-                <rect class="ap" style="animation-delay:5.04s" x="164" y="166" width="58" height="17" rx="8.5" fill="var(--claret)"/>
-                <g class="ap" style="animation-delay:5.28s">
-                  <path d="M232 175 L232 193 L236.5 188.5 L239.5 195 L242 193.8 L239 187.6 L245 187.4 Z"
-                        fill="var(--ink)" stroke="var(--card)" stroke-width="1"/>
-                </g>
-                </svg>
-                </div>
-                <figcaption class="figure-cap">
-                  <span>Lám. II — Web personal</span>
-                  <em>Perfil y servicios</em>
-                </figcaption>
-              </div>
-              <div class="slide" data-i="2">
-                <div class="figure-in">
-                <svg viewBox="0 0 420 300" role="img" aria-label="Maqueta de la web de un pequeño negocio">
-                <g fill="none" stroke="var(--ink-3)" stroke-width="1" opacity=".7">
-                  <path class="ink" pathLength="100" style="animation-delay:0.18s;animation-duration:0.78s" d="M18 38 H402 V288 H18 Z"/>
-                </g>
-                <g fill="none" stroke="var(--ink-3)" stroke-width=".8" stroke-dasharray="3 4" opacity=".4">
-                  <path class="ink" pathLength="100" style="animation-delay:0.51s;animation-duration:0.42s" d="M146 38 V288"/>
-                  <path class="ink" pathLength="100" style="animation-delay:0.57s;animation-duration:0.42s" d="M274 38 V288"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:0.84s;animation-duration:0.6s" d="M28 48 H392 V70 H28 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.2s">
-                  <circle cx="41" cy="59" r="5.5" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                  <rect x="52" y="56" width="32" height="5" rx="2.5" fill="var(--ink)" opacity=".8"/>
-                  <g fill="var(--ink-3)" opacity=".6">
-                    <rect x="286" y="57" width="22" height="4" rx="2"/>
-                    <rect x="316" y="57" width="22" height="4" rx="2"/>
-                  </g>
-                  <rect x="348" y="53" width="34" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width="1"/>
-                </g>
-                <g fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round">
-                  <path class="ink" pathLength="100" style="animation-delay:1.32s;animation-duration:0.72s" d="M28 86 H392 V158 H28 Z"/>
-                </g>
-                <g class="ap" style="animation-delay:1.74s" fill="none" stroke="var(--ink-3)" stroke-width=".8" opacity=".4">
-                  <path d="M28 86 L392 158 M392 86 L28 158"/>
-                </g>
-                <g fill="var(--ink)" opacity=".82">
-                  <rect class="ap" style="animation-delay:1.98s" x="28" y="172" width="150" height="9" rx="3"/>
-                </g>
-                <text class="ap" style="animation-delay:2.16s" x="28" y="200" font-family="IBM Plex Sans, sans-serif" font-size="7" fill="var(--ink-3)" letter-spacing=".8">EQUIPO</text>
-                <g>
-                  <g class="ap" style="animation-delay:2.4s">
-                    <circle cx="46" cy="222" r="13" fill="none" stroke="var(--ink-2)" stroke-width="1.1"/>
-                    <rect x="28" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".5"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.49s">
-                    <circle cx="116" cy="222" r="13" fill="none" stroke="var(--ink-2)" stroke-width="1.1"/>
-                    <rect x="98" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".5"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.58s">
-                    <circle cx="186" cy="222" r="13" fill="none" stroke="var(--ink-2)" stroke-width="1.1"/>
-                    <rect x="168" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".5"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.67s">
-                    <circle cx="256" cy="222" r="13" fill="none" stroke="var(--ink-2)" stroke-width="1.1"/>
-                    <rect x="238" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".5"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.76s">
-                    <circle cx="326" cy="222" r="13" fill="none" stroke="var(--ink-2)" stroke-width="1.1"/>
-                    <rect x="308" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".5"/>
-                  </g>
-                  <g class="ap" style="animation-delay:2.85s">
-                    <circle cx="376" cy="222" r="13" fill="none" stroke="var(--claret)" stroke-width="1.1" stroke-dasharray="3 3"/>
-                    <rect x="358" y="242" width="36" height="4" rx="2" fill="var(--ink-3)" opacity=".35"/>
-                  </g>
-                </g>
-                <g fill="var(--ink-3)" opacity=".4">
-                  <rect class="ap" style="animation-delay:3.0s" x="28"  y="266" width="168" height="3.5" rx="1.75"/>
-                  <rect class="ap" style="animation-delay:3.06s" x="220" y="266" width="140" height="3.5" rx="1.75"/>
-                </g>
-                <g fill="none" stroke="var(--claret)" stroke-width=".9">
-                  <path class="ink" pathLength="100" style="animation-delay:3.24s;animation-duration:0.48s" d="M28 32 H392"/>
-                  <path class="ink" pathLength="100" style="animation-delay:3.42s;animation-duration:0.24s" d="M28 27 V37 M392 27 V37"/>
-                </g>
-                <text class="ap" style="animation-delay:3.6s" x="210" y="29" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="var(--claret)" letter-spacing=".6">1 200</text>
-                <path class="ink" pathLength="100" style="animation-delay:4.32s;animation-duration:0.6s"
-                      d="M4 26 V12 Q4 6 10 6 H410 Q416 6 416 12 V26" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
-                <g class="ap" style="animation-delay:4.8s">
-                  <circle cx="16" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="26" cy="16" r="2.6" fill="var(--ink-3)"/>
-                  <circle cx="36" cy="16" r="2.6" fill="var(--claret)"/>
-                  <rect x="52" y="10" width="168" height="12" rx="6" fill="none" stroke="var(--ink-3)" stroke-width=".9" opacity=".6"/>
-                </g>
-                <rect class="ap" style="animation-delay:5.04s" x="348" y="53" width="34" height="12" rx="6.0" fill="var(--claret)"/>
-                <g class="ap" style="animation-delay:5.28s">
-                  <path d="M300 164 L300 182 L304.5 177.5 L307.5 184 L310 182.8 L307 176.6 L313 176.4 Z"
-                        fill="var(--ink)" stroke="var(--card)" stroke-width="1"/>
-                </g>
-                </svg>
-                </div>
-                <figcaption class="figure-cap">
-                  <span>Lám. III — Web de negocio</span>
-                  <em>Equipo y servicios</em>
-                </figcaption>
-              </div>
-            </div>
-
-            <div class="face face-back">
-              <div class="slide is-on" data-i="0">
-                <div class="tk">
-                  <div class="tk-head">
-                    <span class="tk-brand ap" style="animation-delay:0.32s">Vestigia Studio</span>
-                    <h3 class="back-title ap" style="animation-delay:0.39s">Marca + web</h3>
-                    <span class="tk-meta ap" style="animation-delay:0.44s">Presupuesto orientativo · Lám. I</span>
-                  </div>
-                  <div class="tk-rule ap" style="animation-delay:0.50s"></div>
-                  <dl class="tk-rows">
-                    <div class="ap" style="animation-delay:0.56s"><dt>Marca personal</dt><i></i><dd>Logo, colores y tipografías</dd></div>
-                    <div class="ap" style="animation-delay:0.63s"><dt>Web</dt><i></i><dd>Diseño y desarrollo a medida</dd></div>
-                    <div class="ap" style="animation-delay:0.70s"><dt>Dominio</dt><i></i><dd>10 años incluidos</dd></div>
-                    <div class="ap" style="animation-delay:0.77s"><dt>Textos</dt><i></i><dd>Te ayudamos a escribirlos</dd></div>
-                    <div class="ap" style="animation-delay:0.84s"><dt>Entrega</dt><i></i><dd>4–6 semanas</dd></div>
-                  </dl>
-                  <div class="tk-rule ap" style="animation-delay:0.95s"></div>
-                  <div class="tk-total ap" style="animation-delay:1.01s">
-                    <span class="tk-total-lbl">Total desde</span>
-                    <span class="back-price">1.700 €</span>
-                  </div>
-                  <p class="tk-note ap" style="animation-delay:1.09s">Todo lo necesario para empezar con buen pie.</p>
-                  <span class="tk-stamp ap" style="animation-delay:1.17s">Sin compromiso</span>
-                </div>
-                <span class="tk-edge" aria-hidden="true"></span>
-              </div>
-              <div class="slide" data-i="1">
-                <div class="tk">
-                  <div class="tk-head">
-                    <span class="tk-brand ap" style="animation-delay:0.32s">Vestigia Studio</span>
-                    <h3 class="back-title ap" style="animation-delay:0.39s">Web profesional</h3>
-                    <span class="tk-meta ap" style="animation-delay:0.44s">Presupuesto orientativo · Lám. II</span>
-                  </div>
-                  <div class="tk-rule ap" style="animation-delay:0.50s"></div>
-                  <dl class="tk-rows">
-                    <div class="ap" style="animation-delay:0.56s"><dt>Para</dt><i></i><dd>Si ya tienes marca</dd></div>
-                    <div class="ap" style="animation-delay:0.63s"><dt>Secciones</dt><i></i><dd>Servicios, sobre ti y contacto</dd></div>
-                    <div class="ap" style="animation-delay:0.70s"><dt>Contacto</dt><i></i><dd>Formulario y WhatsApp</dd></div>
-                    <div class="ap" style="animation-delay:0.77s"><dt>Dominio y alta</dt><i></i><dd>Incluidos</dd></div>
-                    <div class="ap" style="animation-delay:0.84s"><dt>Entrega</dt><i></i><dd>3–4 semanas</dd></div>
-                  </dl>
-                  <div class="tk-rule ap" style="animation-delay:0.95s"></div>
-                  <div class="tk-total ap" style="animation-delay:1.01s">
-                    <span class="tk-total-lbl">Total desde</span>
-                    <span class="back-price">1.200 €</span>
-                  </div>
-                  <p class="tk-note ap" style="animation-delay:1.09s">La dirección que pones en tu tarjeta.</p>
-                  <span class="tk-stamp ap" style="animation-delay:1.17s">Sin compromiso</span>
-                </div>
-                <span class="tk-edge" aria-hidden="true"></span>
-              </div>
-              <div class="slide" data-i="2">
-                <div class="tk">
-                  <div class="tk-head">
-                    <span class="tk-brand ap" style="animation-delay:0.32s">Vestigia Studio</span>
-                    <h3 class="back-title ap" style="animation-delay:0.39s">Mantenimiento</h3>
-                    <span class="tk-meta ap" style="animation-delay:0.44s">Presupuesto orientativo · Lám. III</span>
-                  </div>
-                  <div class="tk-rule ap" style="animation-delay:0.50s"></div>
-                  <dl class="tk-rows">
-                    <div class="ap" style="animation-delay:0.56s"><dt>Alojamiento</dt><i></i><dd>Incluido</dd></div>
-                    <div class="ap" style="animation-delay:0.63s"><dt>Copias</dt><i></i><dd>Cada semana</dd></div>
-                    <div class="ap" style="animation-delay:0.70s"><dt>Cambios</dt><i></i><dd>Textos, fotos y precios</dd></div>
-                    <div class="ap" style="animation-delay:0.77s"><dt>Permanencia</dt><i></i><dd>Ninguna</dd></div>
-                    <div class="ap" style="animation-delay:0.84s"><dt>Respuesta</dt><i></i><dd>En 48 h</dd></div>
-                  </dl>
-                  <div class="tk-rule ap" style="animation-delay:0.95s"></div>
-                  <div class="tk-total ap" style="animation-delay:1.01s">
-                    <span class="tk-total-lbl">Total desde</span>
-                    <span class="back-price">30 €/mes</span>
-                  </div>
-                  <p class="tk-note ap" style="animation-delay:1.09s">Tu web al día sin tener que tocarla.</p>
-                  <span class="tk-stamp ap" style="animation-delay:1.17s">Sin compromiso</span>
-                </div>
-                <span class="tk-edge" aria-hidden="true"></span>
-              </div>
-            </div>
-
-            </div><!-- /flip -->
-          </figure>
-          </div>
-          <dl class="facts facts-static">
-            <div><dt>Para</dt><dd>Autónomos y pequeños negocios</dd></div>
-            <div><dt>Incluye</dt><dd>Marca, web y dominio</dd></div>
-            <div><dt>Entrega</dt><dd>3–6 semanas</dd></div>
-            <div><dt>Desde</dt><dd>1.200 €</dd></div>
-          </dl>
-        </div>
+  <div class="wrap intro">
+    <div class="narrow">
+      <h1>Damos el salto digital <em>contigo</em>.</h1>
+      <p>
+        Soy Dani y en Estudi Vilà acompañamos a negocios como el tuyo en su paso a internet.
+        Creamos tu identidad de marca, diseñamos tu web, la posicionamos en Google y ponemos a tu alcance
+        las herramientas que necesitas para destacar en un entorno cada vez más digital.
+      </p>
+      <p>
+        Webs que hacen crecer tu negocio, con trato cercano y precio cerrado antes de empezar.
+      </p>
+      <div class="cta">
+        <a class="btn" href="#contacto">Escríbeme</a>
+        <a class="link" href="#trabajos">Ver nuestros trabajos</a>
       </div>
     </div>
-  </section>
+    <figure class="me">
+      <svg class="frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="16,0 100,0 84,100 0,100" pathLength="1" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="pic"><img src="img/jo.jpeg" width="945" height="2048" alt="Dani, sonriendo, con un jersey negro"></div>
+    </figure>
+  </div>
 
-  <!-- ===================== TRABAJOS ===================== -->
-  <section class="sec sec-1" id="trabajos">
+  <section id="trabajos" class="works">
     <div class="wrap">
-      <div class="sec-head rv">
-        <span class="lbl">Trabajos</span>
-          <h2>Lo que llevamos hecho.</h2>
-          <p>Webs publicadas y en uso. Cada una con su propia identidad, ninguna sale de una plantilla.</p>
-      </div>
+      <span class="tag live">4 en línea</span>
+      <h2 class="big">Últimos trabajos</h2>
 
-      <div class="tiles">
-        <a class="tile rv" href="https://ovisproject.com" target="_blank" rel="noopener">
-          <div class="tile-fig tile-fig-shot">
-            <img class="tile-shot" alt="Portada de la web del proyecto OVIS" src="img/ovis.webp" width="800" height="364" loading="lazy" decoding="async">
-            <div class="tile-word-wrap">
-              <span class="tile-word" aria-label="Ovis"><b>O</b><b>v</b><b>i</b><b>s</b></span>
-              <span class="tile-word-sub">Origins of Variability in Island Systems</span>
-            </div>
-            <span class="tile-fignum lbl">Fig. 1</span>
-          </div>
-          <div class="tile-body">
-            <h3>Web de difusión de un proyecto Marie Skłodowska-Curie sobre ganadería insular en el Mediterráneo occidental.</h3>
-            <dl class="tile-specs">
-              <div><dt>Institución</dt><dd>Cardiff University</dd></div>
-              <div><dt>Financiación</dt><dd>Horizon Europe · MSCA</dd></div>
-              <div><dt>Enlace</dt><dd class="go">ovisproject.com ↗</dd></div>
-            </dl>
-          </div>
+      <div class="fan">
+        <a class="win" data-i="0" href="https://ovisproject.com" target="_blank" rel="noopener" aria-label="Abrir ovisproject.com">
+          <div class="bar"><i></i><i></i><i></i><span>ovisproject.com</span></div>
+          <img src="img/ovis.webp" width="800" height="364" alt="Portada de la web del proyecto OVIS" loading="lazy" decoding="async">
         </a>
-
-        <a class="tile rv" href="https://herbetadelbosc.com" target="_blank" rel="noopener">
-          <div class="tile-fig tile-fig-shot tile-fig-bosc">
-            <img class="tile-shot" alt="Portada de la web de Herbeta del Bosc" src="img/herbeta.webp" width="1200" height="546" loading="lazy" decoding="async">
-            <div class="tile-word-wrap">
-              <span class="tile-word tile-word-sm" aria-label="Herbeta"><b>H</b><b>e</b><b>r</b><b>b</b><b>e</b><b>t</b><b>a</b></span>
-              <span class="tile-word-sub">Banys de bosc a Mallorca</span>
-            </div>
-            <span class="tile-fignum lbl">Fig. 2</span>
-          </div>
-          <div class="tile-body">
-            <h3>Web de una empresa de baños de bosque y educación ambiental: experiencias, agenda, programas para escuelas y tienda de ilustraciones.</h3>
-            <dl class="tile-specs">
-              <div><dt>Cliente</dt><dd>Herbeta del Bosc</dd></div>
-              <div><dt>Sector</dt><dd>Naturaleza · Educación ambiental</dd></div>
-              <div><dt>Enlace</dt><dd class="go">herbetadelbosc.com ↗</dd></div>
-            </dl>
-          </div>
+        <a class="win" data-i="2" href="https://herbetadelbosc.com" target="_blank" rel="noopener" aria-label="Abrir herbetadelbosc.com">
+          <div class="bar"><i></i><i></i><i></i><span>herbetadelbosc.com</span></div>
+          <img src="img/herbeta.webp" width="1200" height="546" alt="Portada de la web de Herbeta del Bosc" loading="lazy" decoding="async">
+        </a>
+        <a class="win" data-i="3" href="https://brasaysal.rest" target="_blank" rel="noopener" aria-label="Abrir brasaysal.rest">
+          <div class="bar"><i></i><i></i><i></i><span>brasaysal.rest</span></div>
+          <img src="img/brasaysal.jpg" width="1600" height="727" alt="Portada de la web del restaurante Brasa &amp; Sal" loading="lazy" decoding="async">
+        </a>
+        <a class="win" data-i="1" href="https://fisolia.fit" target="_blank" rel="noopener" aria-label="Abrir fisolia.fit">
+          <div class="bar"><i></i><i></i><i></i><span>fisolia.fit</span></div>
+          <img src="img/fisolia.jpg" width="1600" height="727" alt="Portada de la web de la clínica de fisioterapia Fisolia" loading="lazy" decoding="async">
+        </a>
+        <a class="win" data-i="4" href="#contacto" aria-label="Pedir mi web">
+          <div class="bar"><i></i><i></i><i></i><span>tunegocio.com</span></div>
+          <img src="img/tunegocio.jpg" width="1132" height="515" alt="Boceto de una web por hacer para tu negocio" loading="lazy" decoding="async">
         </a>
       </div>
+
+      <div class="tabs" role="tablist" aria-label="Trabajos">
+        <button role="tab" id="tab-0" aria-controls="info-0" aria-selected="true">01 · OVIS</button>
+        <button role="tab" id="tab-3" aria-controls="info-3" aria-selected="false" tabindex="-1">02 · Fisolia</button>
+        <button role="tab" id="tab-1" aria-controls="info-1" aria-selected="false" tabindex="-1">03 · Herbeta del Bosc</button>
+        <button role="tab" id="tab-2" aria-controls="info-2" aria-selected="false" tabindex="-1">04 · Brasa &amp; Sal</button>
+        <button role="tab" id="tab-4" aria-controls="info-4" aria-selected="false" tabindex="-1">05 · ¿La tuya?</button>
+      </div>
+
+      <div class="work-info" id="info-0" role="tabpanel" aria-labelledby="tab-0">
+        <h3>OVIS</h3>
+        <p class="sub">Cardiff University · Horizon Europe</p>
+        <p>
+          Un proyecto de investigación Marie Skłodowska-Curie sobre la ganadería
+          en las islas del Mediterráneo occidental. Necesitaban una web para
+          explicar el proyecto fuera del ámbito académico.
+        </p>
+        <a class="btn" href="https://ovisproject.com" target="_blank" rel="noopener">Ver la web ↗</a>
+      </div>
+      <div class="work-info" id="info-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+        <h3>Herbeta del Bosc</h3>
+        <p class="sub">Baños de bosque · Mallorca</p>
+        <p>
+          Baños de bosque y educación ambiental. La web está en catalán y reúne
+          las experiencias, la agenda de salidas, los programas para escuelas y
+          una pequeña tienda de ilustraciones.
+        </p>
+        <a class="btn" href="https://herbetadelbosc.com" target="_blank" rel="noopener">Ver la web ↗</a>
+      </div>
+      <div class="work-info" id="info-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+        <h3>Brasa &amp; Sal</h3>
+        <p class="sub">Restaurante · Valencia</p>
+        <p>
+          Cocina mediterránea a la brasa. La web reúne la carta, la galería,
+          las reseñas y el horario, con el botón de reserva siempre a mano.
+        </p>
+        <a class="btn" href="https://brasaysal.rest" target="_blank" rel="noopener">Ver la web ↗</a>
+      </div>
+      <div class="work-info" id="info-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+        <h3>Fisolia</h3>
+        <p class="sub">Fisioterapia · Madrid</p>
+        <p>
+          Clínica de fisioterapia y pilates terapéutico. La web presenta los
+          tratamientos, el equipo, las opiniones, las tarifas y las preguntas
+          frecuentes, con la cita a un clic.
+        </p>
+        <a class="btn" href="https://fisolia.fit" target="_blank" rel="noopener">Ver la web ↗</a>
+      </div>
+      <div class="work-info" id="info-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+        <h3>¿La tuya?</h3>
+        <p class="sub">Tu negocio · La siguiente</p>
+        <p>
+          Este hueco está libre. Cuéntame a qué te dedicas y te digo cómo
+          sería tu web y cuánto costaría.
+        </p>
+        <a class="btn" href="#contacto">Escríbeme</a>
+      </div>
     </div>
   </section>
 
-  <!-- ===================== SERVICIOS ===================== -->
-  <section class="sec sec-2 sec-tight" id="servicios">
+  <section id="precios">
     <div class="wrap">
-      <div class="sec-head rv">
-        <span class="lbl">Servicios</span>
-          <h2>Ofrecemos:</h2>
+      <div class="prices-head">
+        <h2 class="big">Precios</h2>
+        <p>Precios de partida, sin IVA. Antes de empezar te paso un presupuesto cerrado y por escrito.</p>
       </div>
 
-      <div class="svc-grid">
-        <article class="svc-card rv">
-          <span class="svc-num">i</span>
-          <h3>Web profesional</h3>
-          <p>Si ya tienes logo: una web a medida con tus servicios, quién eres y cómo contactarte. Dominio y alta incluidos.</p>
-          <span class="svc-price">desde 1.200 €</span>
-        </article>
+      <ul class="plans">
+        <li class="plan">
+          <div class="plan-top"><h3>Web</h3><span class="chip">3–4 semanas</span></div>
+          <p class="for">Para quien ya tiene logo.</p>
+          <p class="price">desde <strong>1.200 €</strong> + IVA</p>
+          <ul>
+            <li>Web a medida</li>
+            <li>Tus servicios, quién eres y cómo contactarte</li>
+            <li>Dominio incluido</li>
+            <li>Puesta en marcha</li>
+          </ul>
+          <a class="btn ghost" href="#contacto">Pedir presupuesto</a>
+        </li>
+        <li class="plan featured">
+          <span class="ribbon">Desde cero</span>
+          <div class="plan-top"><h3>Marca y web</h3><span class="chip">4–6 semanas</span></div>
+          <p class="for">Para quien empieza de cero.</p>
+          <p class="price">desde <strong>1.700 €</strong> + IVA</p>
+          <ul>
+            <li>Diseño de marca: logo, colores y tipografías</li>
+            <li>La web hecha con tu nueva marca</li>
+            <li>10 años de dominio incluidos</li>
+            <li>Puesta en marcha</li>
+          </ul>
+          <a class="btn ghost" href="#contacto">Pedir presupuesto</a>
+        </li>
+        <li class="plan monthly">
+          <div class="plan-top"><h3>Mantenimiento</h3><span class="chip">Mensual</span></div>
+          <p class="for">Para olvidarte de la parte técnica.</p>
+          <p class="price">desde <strong>30 €</strong> /mes + IVA</p>
+          <ul>
+            <li>Alojamiento</li>
+            <li>Copias de seguridad semanales</li>
+            <li>Cambios del día a día: precios, horarios, fotos nuevas</li>
+            <li>Sin permanencia</li>
+          </ul>
+          <a class="btn ghost" href="#contacto">Preguntar</a>
+        </li>
+      </ul>
 
-        <article class="svc-card rv">
-          <span class="svc-num">ii</span>
-          <h3>Marca personal + web</h3>
-          <p>Empezamos de cero: diseñamos tu marca (logo, colores, tipografías) y la web con ella. Incluye 10 años de dominio.</p>
-          <span class="svc-price">desde 1.700 €</span>
-        </article>
-
-        <article class="svc-card rv">
-          <span class="svc-num">iii</span>
-          <h3>Mantenimiento</h3>
-          <p>Alojamiento, copias de seguridad y los cambios del día a día: precios, horarios, fotos nuevas.</p>
-          <span class="svc-price">desde 30 €/mes</span>
-        </article>
-      </div>
+      <p class="promise">
+        <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="1.5" width="10" height="13" rx="1.5"/><path d="M5.5 5.5h5M5.5 8h5M5.5 10.5h3"/></svg>Presupuesto cerrado y por escrito</span>
+        <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5l3 3-8 8H2.5v-3z"/></svg>Te ayudo a escribir los textos, incluido en el precio</span>
+      </p>
     </div>
   </section>
 
-  <!-- ===================== CIERRE ===================== -->
-  <section class="sec end" id="contacto">
-    <div class="wrap end-grid">
-      <div class="end-txt">
-        <span class="lbl">Contacto</span>
-        <h2>Cuéntanos <em>a qué te dedicas.</em></h2>
-        <p>Dos líneas sobre tu trabajo y lo que necesitas, y te decimos qué se puede hacer y cuánto cuesta. Sin compromiso.</p>
-        <ul class="end-list">
-          <li><b>Respondemos en 48 h</b> con una propuesta y un precio cerrado.</li>
-          <li><b>Precio cerrado</b> y por escrito, sin sorpresas al final.</li>
-          <li><b>Sin permanencia</b> en el mantenimiento.</li>
-        </ul>
-        <a class="end-mail" href="mailto:hola@vestigia.studio">hola@vestigia.studio</a>
-      </div>
+  <section id="contacto">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div class="contact-txt">
+          <p class="eyebrow">Hablemos</p>
+          <h2>Cuéntame tu idea y <em>avancemos juntos</em></h2>
+          <p>Una buena web trabaja para tu negocio todos los días:</p>
+          <ul class="perks">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l5 5"/></svg>
+              <div><strong>Que te encuentren en Google</strong><span>Apareces cuando alguien busca lo que tú haces, en tu zona.</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M10 2l2.3 4.9 5.2.6-3.9 3.6 1 5.2L10 13.8l-4.6 2.5 1-5.2-3.9-3.6 5.2-.6z"/></svg>
+              <div><strong>Una imagen que da confianza</strong><span>Tu marca y tu web dicen que eres un profesional antes de que hables con nadie.</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l4.5-4.5 3 3L17 7"/><path d="M12.5 7H17v4.5"/></svg>
+              <div><strong>Clientes nuevos</strong><span>Llegas más allá del boca a boca, a todo tu mercado potencial.</span></div>
+            </li>
+          </ul>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M3 5.5l7 5.5 7-5.5"/></svg>
+              <a href="mailto:hola@estudivila.com">hola@estudivila.com</a>
+            </li>
+          </ul>
+        </div>
 
-      <form class="form" id="form">
-        <div class="form-row">
-          <label for="f-nom">Nombre</label>
-          <input id="f-nom" name="nombre" type="text" placeholder="Nombre y apellidos" required>
-        </div>
-        <div class="form-row">
-          <label for="f-mail">Correo</label>
-          <input id="f-mail" name="correo" type="email" placeholder="tu@correo.com" required>
-        </div>
-        <div class="form-two">
-          <div class="form-row">
-            <label for="f-tipo">Qué necesitas</label>
-            <select id="f-tipo" name="tipo">
-              <option>Marca personal + web</option>
-              <option>Web profesional</option>
-              <option>Solo mantenimiento</option>
-              <option>Otra cosa</option>
-            </select>
+        <form class="form" id="form">
+          <div class="form-head">
+            <div>
+              <h3>Pongámonos a ello</h3>
+            </div>
+            <span class="fast"><i></i>24–48&nbsp;h</span>
           </div>
-          <div class="form-row">
-            <label for="f-pres">Presupuesto</label>
-            <select id="f-pres" name="presupuesto">
-              <option>Aún no lo sé</option>
-              <option>Hasta 1.200 €</option>
-              <option>1.200 – 2.000 €</option>
-              <option>Más de 2.000 €</option>
-            </select>
+          <div>
+            <label for="f-nom">Nombre</label>
+            <input id="f-nom" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required>
           </div>
-        </div>
-        <div class="form-row">
-          <label for="f-msg">Tu trabajo, en dos líneas</label>
-          <textarea id="f-msg" name="mensaje" rows="3" placeholder="A qué te dedicas, si ya tienes logo o dominio, para cuándo lo necesitas…"></textarea>
-        </div>
-        <button class="btn btn-solid" type="submit">Enviar</button>
-        <p class="form-note">Se abrirá tu correo con el mensaje ya redactado.</p>
-      </form>
+          <div>
+            <label for="f-mail">Correo</label>
+            <input id="f-mail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+          </div>
+          <fieldset class="full">
+            <legend>¿Qué necesitas?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="servicio" value="Web personal" checked><span>Web personal</span></label>
+              <label class="opt"><input type="radio" name="servicio" value="Marca personal y web"><span>Marca personal y web</span></label>
+              <label class="opt"><input type="radio" name="servicio" value="Marca personal"><span>Marca personal</span></label>
+              <label class="opt"><input type="radio" name="servicio" value="Web y tienda online"><span>Web y tienda online</span></label>
+              <label class="opt"><input type="radio" name="servicio" value="Otro"><span>Otro</span></label>
+            </div>
+          </fieldset>
+          <div class="full">
+            <div class="msg-top">
+              <label for="f-msg">Cuéntame tu idea</label>
+              <span class="cuenta" id="f-msg-cuenta">0 / 500</span>
+            </div>
+            <textarea id="f-msg" name="mensaje" rows="3" maxlength="500" aria-describedby="f-msg-cuenta" placeholder="A qué te dedicas, si ya tienes logo o dominio, para cuándo lo necesitas…"></textarea>
+          </div>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Pedir información <span aria-hidden="true">→</span></button>
+          <p class="form-fine">Sin compromiso. Te respondo yo, en persona.</p>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <span class="foot-name">Vestigia Studio</span>
-      <p>Diseño web y marca personal para autónomos y pequeños negocios.</p>
-    </div>
-    <nav class="foot-col" aria-label="Secciones">
-      <span class="foot-h">Estudio</span>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#servicios">Servicios</a>
-    </nav>
-    <div class="foot-col">
-      <span class="foot-h">Contacto</span>
-      <a href="mailto:hola@vestigia.studio">hola@vestigia.studio</a>
-      <a href="#contacto">Pedir presupuesto</a>
-      <span>Palma de Mallorca</span>
-    </div>
-  </div>
+<footer>
   <div class="wrap">
-    <div class="foot-base">
-      <span>© 2026 Vestigia Studio</span>
-      <span>Hecha a mano, sin plantillas.</span>
-    </div>
+    <span>© 2026 Estudi Vilà</span>
+    <a class="link" href="mailto:hola@estudivila.com">hola@estudivila.com</a>
   </div>
 </footer>
 
 <script>
-(function () {
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var io = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  /* Profundidad en la foto: sigue al ratón dentro de la presentación.
+     Solo con ratón y si no se ha pedido reducir el movimiento. */
+  (function () {
+    if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var intro = document.querySelector(".intro");
+    var me = intro.querySelector(".me");
+    intro.addEventListener("pointermove", function (e) {
+      var r = me.getBoundingClientRect();
+      var x = (e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2);
+      var y = (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2);
+      me.style.setProperty("--mx", Math.max(-1, Math.min(1, x)).toFixed(3));
+      me.style.setProperty("--my", Math.max(-1, Math.min(1, y)).toFixed(3));
     });
-  }, { threshold: .1, rootMargin: "0px 0px -5% 0px" });
-  document.querySelectorAll(".rv").forEach(function (el) {
-    if (reduced) { el.classList.add("in"); } else { io.observe(el); }
-  });
+    intro.addEventListener("pointerleave", function () {
+      me.style.setProperty("--mx", 0);
+      me.style.setProperty("--my", 0);
+    });
+  })();
 
-  /* ---------- la lámina se inclina siguiendo al ratón ---------- */
-  var fig = document.querySelector(".figure");
-  var hero = document.querySelector(".hero");
-  var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  /* Trabajos: el abanico gira para poner en el centro el trabajo elegido.
+     Pestañas con flechas izquierda/derecha, como manda el patrón de tabs. */
+  (function () {
+    var tabs = [].slice.call(document.querySelectorAll(".tabs [role=tab]"));
+    var wins = [].slice.call(document.querySelectorAll(".fan .win"));
+    var n = tabs.length, actual = 0;
 
-  if (fig && hero && fine && !reduced) {
-    var REST = { rx: 2.4, ry: -3.6, sh: .75 };
-    var cur = { rx: REST.rx, ry: REST.ry, sh: REST.sh };
-    var tgt = { rx: REST.rx, ry: REST.ry, sh: REST.sh };
-    var running = false;
-
-    function tick() {
-      var dx = tgt.rx - cur.rx, dy = tgt.ry - cur.ry, ds = tgt.sh - cur.sh;
-      cur.rx += dx * .09;
-      cur.ry += dy * .09;
-      cur.sh += ds * .09;
-      fig.style.setProperty("--rx", cur.rx.toFixed(2) + "deg");
-      fig.style.setProperty("--ry", cur.ry.toFixed(2) + "deg");
-      fig.style.setProperty("--sheen", cur.sh.toFixed(3));
-      if (Math.abs(dx) + Math.abs(dy) + Math.abs(ds) > .002) {
-        requestAnimationFrame(tick);
-      } else {
-        running = false;
-      }
+    function ir(i, foco) {
+      actual = (i + n) % n;
+      tabs.forEach(function (t, k) {
+        var si = k === actual;
+        t.setAttribute("aria-selected", si);
+        t.tabIndex = si ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !si;
+      });
+      wins.forEach(function (w) {
+        var i = +w.dataset.i, si = i === actual;
+        w.style.setProperty("--s", i - (n - 1) / 2);          // su sitio en el abanico
+        w.style.setProperty("--a", Math.abs(i - (n - 1) / 2)); // las de fuera, un poco más bajas
+        w.style.zIndex = si ? n : n - Math.abs(i - actual);   // la elegida delante; las vecinas, después
+        w.toggleAttribute("data-on", si);
+        w.tabIndex = si ? 0 : -1;
+      });
+      if (foco) tabs[actual].focus();
     }
 
-    function wake() { if (!running) { running = true; requestAnimationFrame(tick); } }
-
-    hero.addEventListener("mousemove", function (e) {
-      var r = hero.getBoundingClientRect();
-      var nx = (e.clientX - r.left) / r.width - .5;   /* -0.5 … 0.5 */
-      var ny = (e.clientY - r.top) / r.height - .5;
-      tgt.rx = REST.rx - ny * 7;
-      tgt.ry = REST.ry + nx * 10;
-      tgt.sh = .55 + (nx + .5) * .5;
-      wake();
+    tabs.forEach(function (t, k) {
+      t.addEventListener("click", function () { ir(k); });
+      t.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") ir(actual + 1, true);
+        if (e.key === "ArrowLeft") ir(actual - 1, true);
+      });
     });
-
-    hero.addEventListener("mouseleave", function () {
-      tgt.rx = REST.rx; tgt.ry = REST.ry; tgt.sh = REST.sh;
-      wake();
+    // un clic en una ventana de detrás la trae delante en vez de abrirla
+    wins.forEach(function (w) {
+      w.addEventListener("click", function (e) {
+        if (!w.hasAttribute("data-on")) { e.preventDefault(); ir(+w.dataset.i); }
+      });
     });
-  }
+    ir(Math.floor(n / 2));   // empieza por la del centro
+  })();
 
+  /* El formulario se envía a Web3Forms, que lo reenvía a mi correo.
+     La clave no es secreta: solo permite enviar mensajes a ese correo.
+     El campo "email" hace que, al responder, la respuesta vaya a quien ha escrito. */
+  var WEB3FORMS_KEY = "PON-AQUI-TU-CLAVE";
 
-  /* ---------- el formulario redacta el correo ---------- */
   var form = document.getElementById("form");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var v = function (id) { return (document.getElementById(id) || {}).value || ""; };
-      var asunto = "Consulta · " + v("f-tipo");
-      var cuerpo =
-        "Nombre: " + v("f-nom") + "\n" +
-        "Correo: " + v("f-mail") + "\n" +
-        "Necesito: " + v("f-tipo") + "\n" +
-        "Presupuesto: " + v("f-pres") + "\n\n" +
-        v("f-msg") + "\n";
-      window.location.href = "mailto:hola@vestigia.studio?subject=" +
-        encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
-    });
-  }
+  var nota = form.querySelector(".form-note");
+  var boton = form.querySelector("button[type=submit]");
+  var msg = form.mensaje, cuenta = document.getElementById("f-msg-cuenta");
+  function contar() { cuenta.textContent = msg.value.length + " / 500"; }
+  msg.addEventListener("input", contar);
 
-  /* ---------- ciclo: dibuja, voltea, lee, cambia de lámina ---------- */
-  var flip = document.querySelector(".flip");
-  var front = document.querySelector(".face-front");
-  var back = document.querySelector(".face-back");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var datos = new FormData(form);
+    datos.append("access_key", WEB3FORMS_KEY);
+    datos.append("subject", "Web: mensaje de " + form.nombre.value);
+    datos.append("from_name", "Web Estudi Vilà");
+    boton.disabled = true;
+    nota.textContent = "Enviando…";
 
-  if (flip && front && back && !reduced) {
-    var DIBUJO = 6200;   /* trazado completo más un respiro */
-    var VOLTEO = 1050;    /* igual que la animación del CSS */
-    var LECTURA = 5400;   /* con la ficha a la vista */
-
-    var caras = front.querySelectorAll(".slide");
-    var dorsos = back.querySelectorAll(".slide");
-    var total = caras.length;
-    var i = 0;
-
-    function mostrar(lista, n) {
-      for (var k = 0; k < lista.length; k++) {
-        lista[k].classList.toggle("is-on", k === n);
-      }
-    }
-
-    function rebobinar() {
-      front.classList.remove("play");
-      void front.offsetWidth;   /* fuerza el reflujo para que la animación arranque de cero */
-      front.classList.add("play");
-    }
-
-    (function ciclo() {
-      setTimeout(function () {
-        /* el dorso se cambia mientras está oculto */
-        mostrar(dorsos, i);
-        fig && fig.classList.add("no-tilt");
-        flip.classList.remove("to-front");
-        flip.classList.add("to-back");
-
-        setTimeout(function () {
-          /* la siguiente lámina se monta con el anverso de espaldas */
-          i = (i + 1) % total;
-          mostrar(caras, i);
-          flip.classList.remove("to-back");
-          flip.classList.add("to-front");
-          setTimeout(rebobinar, 420);
-
-          setTimeout(function () {
-            fig && fig.classList.remove("no-tilt");
-            ciclo();
-          }, VOLTEO);
-
-        }, VOLTEO + LECTURA);
-      }, DIBUJO);
-    })();
-  }
-})();
+    fetch("https://api.web3forms.com/submit", { method: "POST", headers: { Accept: "application/json" }, body: datos })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res.success) throw new Error(res.message);
+        form.reset();
+        contar();
+        nota.textContent = "¡Gracias! Me ha llegado tu mensaje. Te escribo en 24–48 h.";
+      })
+      .catch(function () {
+        nota.innerHTML = 'No se ha podido enviar. Prueba otra vez o escríbeme a <a class="link" href="mailto:hola@estudivila.com">hola@estudivila.com</a>.';
+      })
+      .then(function () { boton.disabled = false; });
+  });
 </script>
 </body>
 </html>
