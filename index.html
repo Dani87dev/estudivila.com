@@ -175,6 +175,45 @@
     .perks-bar { order: 2; }
   }
 
+  /* ---------- portada en móvil (hasta 767 px) ----------
+     Cabecera, foto de 340 px, texto y dos botones: todo en la
+     primera pantalla de 390 × 844. En escritorio no cambia nada. */
+  .m-only { display: none; }
+  @media (max-width: 767px) {
+    html, body { overflow-x: hidden; }
+    .d-only, .perks-bar { display: none !important; }
+    .m-only { display: block; }
+    .hero { min-height: 0; background: #F1EDE8; color: #2E1A24; }
+    .top { order: 1; padding: 14px 20px; }
+    .logo { gap: .5rem; color: #2E1A24; }
+    .logo .dash { width: 1.3rem; margin-bottom: .4rem; background: #C8461F; }
+    .logo .s { font-size: .7rem; }
+    .logo .v { font-size: 1.55rem; margin-top: .2rem; }
+    .top nav a.wa-btn {
+      display: inline-flex; align-items: center; gap: .45rem;
+      padding: .55rem 1rem; border: 1.5px solid #2E1A24; border-radius: 999px;
+      font: 500 .875rem/1 var(--sans); color: #2E1A24; text-decoration: none;
+    }
+    .wa-btn svg { width: 1.15rem; height: 1.15rem; }
+    .hero-bg { order: 2; position: relative; inset: auto; height: 340px; background: none; }
+    .hero-bg img { object-position: 100% 55%; } /* con esta foto, 100% enseña el arco y la lámpara como en el diseño */
+    .hero-bg::after { display: none; }
+    .hero-main { order: 3; padding: 20px 20px 24px; }
+    .hero-txt { max-width: none; width: 100%; }
+    .hero-txt .eyebrow-line { font: 400 11px/1.3 var(--mono); letter-spacing: .12em; color: #2E1A24; }
+    .hero-txt .eyebrow-line::after { display: none; }
+    .hero h1 { margin-top: 12px; font: 500 40px/1.02 var(--serif); letter-spacing: -.02em; color: #2E1A24; }
+    .hero h1 em { color: #C8461F; }
+    .hero-txt .lead-m { margin-top: 12px; font: 400 16px/1.5 var(--sans); color: #2E1A24; }
+    .cta-m a {
+      display: flex; align-items: center; justify-content: center; width: 100%;
+      border-radius: 999px; text-decoration: none; font-family: var(--sans); font-weight: 500;
+    }
+    .cta-m .m-main { margin-top: 28px; height: 66px; background: #1a1416; color: #F1EDE8; font-size: 18px; }
+    .cta-m .m-sec { margin-top: 14px; height: 54px; border: 1.5px solid #2E1A24; color: #2E1A24; font-size: 16px; }
+    .fan { width: 78%; }
+  }
+
   /* ---------- trabajos ----------
      Sobre la seda berenjena. Abanico de ventanas: la elegida sale delante. */
   .works {
@@ -491,7 +530,9 @@
       <a href="#precios">Servicios</a>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#contacto">Contacto</a>
-      <a class="btn ghost" href="#contacto">Hablemos <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn ghost d-only" href="#contacto">Hablemos <span class="arr" aria-hidden="true">→</span></a>
+      <!-- WhatsApp en espera: cuando tengas el número, cambia href por https://wa.me/NUMERO -->
+      <a class="wa-btn m-only" href="#contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.6 5.6 6.1l1.2-1.3-1.9-.9-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-.9-1.9z" fill="currentColor" stroke="none"/></svg>Hablemos</a>
     </nav>
   </div>
 
@@ -499,9 +540,14 @@
     <div class="hero-txt">
       <p class="eyebrow-line">Diseño web · Marca · Presencia digital</p>
       <h1>Ideas que también se <em>ven</em>.</h1>
-      <p>Soy Dani, y en Estudi Vilà te ayudo a dar el salto a internet o a mejorar la imagen que ya proyecta tu negocio.</p>
-      <p>Creo o renuevo tu marca, diseño tu web y la preparo para que tus futuros clientes te encuentren en Google.</p>
-      <div class="cta">
+      <p class="d-only">Soy Dani, y en Estudi Vilà te ayudo a dar el salto a internet o a mejorar la imagen que ya proyecta tu negocio.</p>
+      <p class="d-only">Creo o renuevo tu marca, diseño tu web y la preparo para que tus futuros clientes te encuentren en Google.</p>
+      <p class="m-only lead-m">Te ayudo a dar el salto a internet o a mejorar la imagen que ya proyecta tu negocio.</p>
+      <div class="m-only cta-m">
+        <a class="m-main" href="#contacto">Solicita presupuesto gratuito</a>
+        <a class="m-sec" href="#trabajos">Ver portafolio</a>
+      </div>
+      <div class="cta d-only">
         <a class="btn" href="#contacto">Cuéntame tu proyecto <span class="arr" aria-hidden="true">→</span></a>
         <a class="under" href="#trabajos">Ver trabajos</a>
       </div>
