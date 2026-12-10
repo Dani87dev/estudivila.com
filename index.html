@@ -120,7 +120,10 @@
   /* velo claro a la izquierda para que el texto se lea en cualquier ancho */
   .hero-bg::after {
     content: ""; position: absolute; inset: 0;
-    background: linear-gradient(90deg, rgba(243,239,233,.85) 0%, rgba(243,239,233,.55) 35%, rgba(243,239,233,0) 55%);
+    background:
+      /* abajo a la izquierda, detrás de la tira de virtudes: en iPad la mesa oscura queda debajo del texto */
+      radial-gradient(60rem 11rem at 0 100%, rgba(243,239,233,.92) 55%, rgba(243,239,233,0) 100%),
+      linear-gradient(90deg, rgba(243,239,233,.85) 0%, rgba(243,239,233,.55) 35%, rgba(243,239,233,0) 55%);
   }
 
   .top {
@@ -188,7 +191,9 @@
     html, body { overflow-x: hidden; }
     .d-only, .perks-bar { display: none !important; }
     .m-only { display: block; }
-    .hero { height: 100svh; min-height: 32rem; background: #F1EDE8; color: #2E1A24; }
+    /* 20 px de más abajo, solo de fondo: en Safari asomaba la sección oscura bajo la barra.
+       El contenido sigue midiendo 100svh, así que los botones no bajan. */
+    .hero { height: calc(100svh + 20px); min-height: calc(32rem + 20px); padding-bottom: 20px; background: #F1EDE8; color: #2E1A24; }
     .top { order: 1; flex: none; padding: 14px max(20px, env(safe-area-inset-right)) 14px max(20px, env(safe-area-inset-left)); }
     .logo { gap: .5rem; color: #2E1A24; }
     .logo .dash { width: 1.3rem; margin-bottom: .4rem; background: #C8461F; }
