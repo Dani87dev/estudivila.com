@@ -271,7 +271,10 @@
   .win .bar i { width: .6rem; height: .6rem; border-radius: 50%; background: #E0A196; }
   .win .bar i:nth-child(2) { background: #E8C98A; }
   .win .bar i:nth-child(3) { background: #9CC9B4; }
-  .win .bar span { margin-left: .6rem; padding: .15rem .7rem; border-radius: 6px; background: rgba(22,25,28,.05); font-size: .75rem; color: var(--ink-2); }
+  .win .bar span { margin-left: .6rem; padding: .15rem .7rem; border-radius: 6px; background: rgba(22,25,28,.05); font-size: .75rem; color: var(--ink-2);
+    min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .4s; }
+  /* las ventanas de detrás quedan tapadas: solo la de delante enseña la dirección */
+  .win:not([data-on]) .bar span { color: transparent; }
   .win img { flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: top center; display: block; }
 
   .tabs {
