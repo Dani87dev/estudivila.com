@@ -1,0 +1,12 @@
+# Archivos de diseño y trabajo (no forman parte de la web)
+*.psd
+*.pdf
+*@2x.png
+Estudi Vila - *
+Gemini_Generated_Image_*
+dan87_*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
