@@ -580,17 +580,40 @@
   @media (max-width: 52rem) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } .foot-brand p { max-width: none; } }
   @media (max-width: 34rem) { .foot-grid { grid-template-columns: 1fr; } }
 
-  /* aviso al enviar el formulario */
-  dialog.ok {
-    border: 0; border-radius: 20px; width: min(26rem, calc(100% - 2rem)); max-width: none;
-    padding: clamp(1.75rem, 4vw, 2.4rem); background: #fff; color: var(--ink);
-    box-shadow: 0 40px 80px -30px rgba(0,0,0,.7);
+  /* ---------- formulario: confirmación en el propio botón ---------- */
+  .form .send-row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: .2rem; }
+  .form .send-row .send {
+    position: relative; overflow: hidden; flex: none; width: auto; margin-top: 0;
+    padding: .9rem 1.6rem; box-shadow: 0 14px 28px -14px rgba(26,23,24,.6);
+    transition: width .5s cubic-bezier(.6,0,.2,1), height .5s cubic-bezier(.6,0,.2,1),
+                background-color .5s cubic-bezier(.6,0,.2,1), padding .5s cubic-bezier(.6,0,.2,1), box-shadow .3s;
   }
-  dialog.ok[open] { animation: info-in .4s ease both; }
-  dialog.ok::backdrop { background: rgba(26,23,24,.6); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
-  dialog.ok h3 { margin-top: 1rem; font: 400 clamp(1.5rem, 3vw, 1.85rem)/1.15 var(--serif); }
-  dialog.ok p { margin-top: .9rem; color: var(--ink-2); font-size: 1rem; }
-  dialog.ok .btn { margin-top: 1.5rem; width: 100%; }
+  .form.is-sent .send-txt { opacity: 0; }
+  .form .send-row .send-txt { display: inline-flex; align-items: center; gap: .55rem; transition: opacity .2s ease; }
+  .form .send-row .send.is-circle,
+  .form .send-row .send.is-circle:hover,
+  .form .send-row .send.is-circle:disabled { height: 56px; padding: 0; border-radius: 50%; background: #B5482A; box-shadow: none; opacity: 1; }
+  .form .send-row .check {
+    position: absolute; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px 0 0 -12px;
+    fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+    opacity: 0; transform: scale(.5);
+    transition: opacity .2s ease, transform .35s cubic-bezier(.2,.8,.2,1.4);
+  }
+  .form .send-row .check path { stroke-dasharray: 24; stroke-dashoffset: 24; transition: stroke-dashoffset .3s ease .1s; }
+  .form .send-row .send.is-check .check { opacity: 1; transform: scale(1); }
+  .form .send-row .send.is-check .check path { stroke-dashoffset: 0; }
+  .ok-msg {
+    flex: 1 1 14rem; display: flex; flex-direction: column; gap: .2rem;
+    opacity: 0; transform: translateY(8px); transition: opacity .4s ease, transform .4s ease;
+  }
+  .ok-msg.is-on { opacity: 1; transform: none; }
+  .ok-msg strong { font-weight: 600; font-size: 1rem; color: var(--ink); }
+  .ok-msg span { font-size: .875rem; color: #5C5753; }
+  .form.is-sent > *:not(.send-row):not(.form-head) { opacity: .55; transition: opacity .4s ease; }
+  @media (prefers-reduced-motion: reduce) {
+    .form .send-row .send, .form .send-row .send-txt, .form .send-row .check, .form .send-row .check path,
+    .ok-msg, .form.is-sent > * { transition: none !important; }
+  }
 
   /* aparición suave al hacer scroll */
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
@@ -800,8 +823,11 @@
             <textarea id="f-msg" name="mensaje" rows="3" maxlength="500" aria-describedby="f-msg-cuenta" placeholder="A qué te dedicas, si ya tienes logo o dominio, para cuándo lo necesitas…"></textarea>
           </div>
           <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn" type="submit">Pedir información <span class="arr" aria-hidden="true">→</span></button>
-          <p class="form-fine">Sin compromiso. Te respondo yo, en persona.</p>
+          <div class="send-row">
+            <button class="btn send" type="submit"><span class="send-txt">Pedir información <span class="arr" aria-hidden="true">→</span></span><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+            <div class="ok-msg" id="ok-msg" role="status" aria-live="polite"></div>
+          </div>
+          <p class="form-fine">Sin compromiso. Te preparo una propuesta a medida.</p>
           <p class="form-note" role="status"></p>
         </form>
       </div>
@@ -863,13 +889,6 @@
   </section>
 
 </main>
-
-<dialog class="ok" id="gracias" aria-labelledby="gracias-t">
-  <span class="fast"><i></i>Mensaje recibido</span>
-  <h3 id="gracias-t">¡Consulta recibida!</h3>
-  <p>En 24–48 h recibirás una contestación. Si en 48 h no has recibido respuesta, revisa la carpeta de spam.</p>
-  <button class="btn" type="button" id="gracias-cerrar">Entendido</button>
-</dialog>
 
 <footer id="pie">
   <div class="wrap foot-grid">
@@ -958,13 +977,6 @@
     els.forEach(function (e) { io.observe(e); });
   })();
 
-  /* Aviso de envío: se cierra con el botón, la tecla Esc o clicando fuera */
-  (function () {
-    var d = document.getElementById("gracias");
-    document.getElementById("gracias-cerrar").addEventListener("click", function () { d.close(); });
-    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
-  })();
-
   /* El formulario se envía a Web3Forms, que lo reenvía a mi correo.
      La clave no es secreta: solo permite enviar mensajes a ese correo. */
   var WEB3FORMS_KEY = "62e470ee-abda-4258-83a1-fd3e3e91252a";
@@ -975,6 +987,27 @@
   var msg = form.mensaje, cuenta = document.getElementById("f-msg-cuenta");
   function contar() { cuenta.textContent = msg.value.length + " / 500"; }
   msg.addEventListener("input", contar);
+
+  /* Envío correcto: el botón se convierte en confirmación (sin modal) */
+  function confirmado() {
+    var ok = document.getElementById("ok-msg");
+    function texto() {
+      ok.innerHTML = "<strong>¡Consulta recibida!</strong><span>Te respondo en 24–48 h. Revisa el spam si no te llega.</span>";
+    }
+    form.classList.add("is-sent");
+    [].forEach.call(form.querySelectorAll("input, textarea"), function (el) { el.disabled = true; });
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      boton.style.width = "56px";
+      boton.classList.add("is-circle", "is-check");
+      texto();
+      ok.classList.add("is-on");
+      return;
+    }
+    boton.style.width = boton.offsetWidth + "px";          // punto de partida de la transición
+    setTimeout(function () { boton.style.width = "56px"; boton.classList.add("is-circle"); }, 200);
+    setTimeout(function () { boton.classList.add("is-check"); }, 650);
+    setTimeout(function () { texto(); ok.classList.add("is-on"); }, 800);
+  }
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -991,13 +1024,13 @@
         if (!res.success) throw new Error(res.message);
         form.reset();
         contar();
-        nota.textContent = "¡Gracias! Me ha llegado tu mensaje. Te escribo en 24–48 h.";
-        document.getElementById("gracias").showModal();
+        nota.textContent = "";
+        confirmado();                                       // el botón queda deshabilitado como confirmación
       })
       .catch(function () {
+        boton.disabled = false;                             // error: el botón vuelve a su estado normal
         nota.innerHTML = 'No se ha podido enviar. Prueba otra vez o escríbeme a <a class="link" href="mailto:hola@estudivila.com">hola@estudivila.com</a>.';
-      })
-      .then(function () { boton.disabled = false; });
+      });
   });
 </script>
 </body>
