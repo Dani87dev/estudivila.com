@@ -10,3 +10,22 @@ dan87_*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Imágenes y archivos sin usar en la web (maquetas, pruebas, capturas, logos de trabajo)
+*@1x.png
+Idees que*
+WhatsApp Image*
+img/carbon-fibre*.png
+img/dark-circles.png
+img/header.jpg
+img/jo.jpeg
+img/logo.jpg
+img/logo.png
+img/logo_estudi_vila.jpg
+img/nyora-icono.png
+img/probes_logo.png
+img/prueba*
+img/web_tunegocio.png
+img/estudivila.com_*
+davinci_*.mp4
+logo-v.*
