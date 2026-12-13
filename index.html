@@ -560,6 +560,18 @@
   footer nav a:hover { color: #fff; }
   footer .link { color: var(--rose); }
 
+  /* aviso al enviar el formulario */
+  dialog.ok {
+    border: 0; border-radius: 20px; width: min(26rem, calc(100% - 2rem)); max-width: none;
+    padding: clamp(1.75rem, 4vw, 2.4rem); background: #fff; color: var(--ink);
+    box-shadow: 0 40px 80px -30px rgba(0,0,0,.7);
+  }
+  dialog.ok[open] { animation: info-in .4s ease both; }
+  dialog.ok::backdrop { background: rgba(26,23,24,.6); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+  dialog.ok h3 { margin-top: 1rem; font: 400 clamp(1.5rem, 3vw, 1.85rem)/1.15 var(--serif); }
+  dialog.ok p { margin-top: .9rem; color: var(--ink-2); font-size: 1rem; }
+  dialog.ok .btn { margin-top: 1.5rem; width: 100%; }
+
   /* aparición suave al hacer scroll */
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
   .reveal.is-in { opacity: 1; transform: none; }
@@ -832,6 +844,13 @@
 
 </main>
 
+<dialog class="ok" id="gracias" aria-labelledby="gracias-t">
+  <span class="fast"><i></i>Mensaje recibido</span>
+  <h3 id="gracias-t">¡Gracias! Ya tengo tu consulta.</h3>
+  <p>Te respondo personalmente en un plazo de 24–48 h. Si no ves mi respuesta, revisa también la carpeta de spam.</p>
+  <button class="btn" type="button" id="gracias-cerrar">Entendido</button>
+</dialog>
+
 <footer>
   <div class="wrap">
     <div class="foot-brand"><b>estudi <span>VILÀ</span></b>© 2026 Estudi Vilà</div>
@@ -897,6 +916,13 @@
     els.forEach(function (e) { io.observe(e); });
   })();
 
+  /* Aviso de envío: se cierra con el botón, la tecla Esc o clicando fuera */
+  (function () {
+    var d = document.getElementById("gracias");
+    document.getElementById("gracias-cerrar").addEventListener("click", function () { d.close(); });
+    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+  })();
+
   /* El formulario se envía a Web3Forms, que lo reenvía a mi correo.
      La clave no es secreta: solo permite enviar mensajes a ese correo. */
   var WEB3FORMS_KEY = "62e470ee-abda-4258-83a1-fd3e3e91252a";
@@ -924,6 +950,7 @@
         form.reset();
         contar();
         nota.textContent = "¡Gracias! Me ha llegado tu mensaje. Te escribo en 24–48 h.";
+        document.getElementById("gracias").showModal();
       })
       .catch(function () {
         nota.innerHTML = 'No se ha podido enviar. Prueba otra vez o escríbeme a <a class="link" href="mailto:hola@estudivila.com">hola@estudivila.com</a>.';
